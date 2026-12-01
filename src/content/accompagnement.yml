@@ -1,8 +1,8 @@
 seo:
   titre: Accompagnement — OPEN CORE
-  description: "Structuration, juridique, financements, sécurité des événements, puis rayonnement et entraide : un accompagnement sur mesure pour les acteurs culturels ruraux. Premier rendez-vous offert."
+  description: "Structuration, juridique, financements, sécurité des événements, puis réseau et coopération : un accompagnement sur mesure pour les acteurs culturels ruraux, et de l'aide pour le financer."
 titre: Accompagnement
-intro: Deux temps pour devenir autonome, puis rayonner. Et quand il faut un pro sur le terrain, la réalisation.
+intro: D'abord gagner en autonomie, puis tisser des liens au-delà de votre structure. Et pour vos événements, un renfort technique.
 temps:
   - titre: Temps 1 — Structuration et autonomie
     intro: Des bases solides pour avancer seul, sereinement.
@@ -23,9 +23,9 @@ temps:
         resultat: Vous trouvez des financements extérieurs (subventions, partenariats) et développez vos ressources propres (activités payantes, adhérents).
         icone: pieces
       - titre: Un lieu aux normes, des événements maîtrisés.
-        resultat: "Accueil du public conforme à la réglementation ERP, dossiers de sécurité, plans de prévention : vous parlez le même langage que vos équipes techniques et vous organisez chaque date avec la rigueur des grandes scènes."
+        resultat: "Accueil du public conforme à la réglementation ERP, dossiers de sécurité, plans de prévention : vous parlez le même langage que vos équipes techniques et vous organisez chaque date avec rigueur."
         icone: bouclier
-  - titre: Temps 2 — Rayonnement et entraide
+  - titre: Temps 2 — Réseau et coopération
     intro: Sortir de l'isolement et entraîner d'autres acteurs avec vous.
     axes:
       - titre: Vous allez chercher vos interlocuteurs.
@@ -35,8 +35,8 @@ temps:
         resultat: Vous rassemblez d'autres acteurs autour d'un projet plus large que le vôtre, le structurez, répartissez les rôles et le menez à terme.
         icone: reseau
 realisation:
-  titre: Réalisation — quand il faut un pro sur le terrain
-  intro: Le jour J, un professionnel des grandes scènes à vos côtés.
+  titre: Réalisation — un renfort technique le jour J
+  intro: Pour vos événements, j'assure la régie générale ou la coordination technique.
   financement: Financées dans le budget de l'événement.
   offres:
     - titre: Régie générale de votre événement.
@@ -46,9 +46,9 @@ realisation:
 etapes:
   titre: Comment ça marche
   liste:
-    - titre: Premier rendez-vous offert, sur place.
+    - titre: Le premier café est pour moi.
       texte: On se rencontre chez vous pour comprendre votre projet.
-    - titre: Démarrage offert.
+    - titre: Le démarrage est à ma charge.
       texte: On vérifie ensemble la solidité du projet et on trouve le bon format.
     - titre: Un format sur mesure.
       texte: Un tarif au projet, ajusté à votre budget.

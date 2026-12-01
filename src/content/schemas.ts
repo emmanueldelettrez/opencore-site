@@ -104,7 +104,9 @@ export const schemas = {
     seo,
     accroche: texte,
     sous_titre: texte,
+    note_financement: texte,
     photo: facultatif,
+    photo_alt: facultatif,
     constat: z.object({ titre: texte, texte }),
     apercu: z.object({ titre: texte, lien_texte: texte }),
     references: z.object({ titre: texte, lien_texte: texte }),
@@ -140,6 +142,7 @@ export const schemas = {
     titre: texte,
     message: texte,
     photo: facultatif,
+    photo_alt: facultatif,
     experiences: z.array(
       z.object({
         titre: texte,

@@ -29,10 +29,17 @@ describe('page Parcours fabriquée', () => {
       expect(doc.text).toContain(e.titre);
       for (const r of e.references) expect(doc.text).toContain(r.nom);
     }
-    expect(doc.querySelectorAll('main img')).toHaveLength(0);
+    expect(doc.querySelectorAll('.frise img')).toHaveLength(0);
   });
 
   it('marque « Parcours » comme page active dans le menu', () => {
     expect(doc.querySelector('nav a[aria-current="page"]')?.text.trim()).toBe(commun.menu.parcours);
+  });
+
+  it('affiche la photo en tête, décrite', () => {
+    const img = doc.querySelector('.hero picture img');
+    expect(img).not.toBeNull();
+    expect(parcours.photo_alt).toBeTruthy();
+    expect(img?.getAttribute('alt')).toBe(parcours.photo_alt);
   });
 });

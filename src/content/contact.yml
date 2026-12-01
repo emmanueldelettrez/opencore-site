@@ -1,5 +1,5 @@
 titre: Parlons de votre projet
-intro: Premier rendez-vous offert, sur place. Appelez ou écrivez, on vous répond vite.
+intro: "Le premier café est pour moi : je viens vous voir pour parler de votre projet. Appelez ou écrivez, je vous réponds vite."
 libelle_telephone: Téléphone
 libelle_mail: Mail
 libelle_zone: Zone d'intervention
@@ -21,4 +21,4 @@ formulaire:
     - Théâtre
     - Autre
   bouton: Envoyer ma demande
-  note_confidentialite: "Votre message nous parvient par mail, via le service Web3Forms. Aucun cookie, aucun suivi."
+  note_confidentialite: "Votre message me parvient par mail, via le service Web3Forms. Aucun cookie, aucun suivi."

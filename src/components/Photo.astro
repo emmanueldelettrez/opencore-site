@@ -1,0 +1,32 @@
+---
+import { Picture } from 'astro:assets';
+import { photoDepuisChemin } from '../lib/photos';
+
+interface Props {
+  /** Chemin de la photo ; vide : rien n'est rendu. */
+  chemin?: string;
+  alt: string;
+  /** En haut de page : chargée tout de suite, pas en différé. */
+  prioritaire?: boolean;
+  /** Largeur affichée, pour que le navigateur choisisse la bonne taille. */
+  tailles?: string;
+}
+
+const { chemin, alt, prioritaire = false, tailles = '(min-width: 64rem) 38rem, 100vw' } = Astro.props;
+const image = photoDepuisChemin(chemin);
+---
+
+{
+  image && (
+    <Picture
+      src={image}
+      alt={alt}
+      formats={['avif', 'webp']}
+      widths={[480, 800, 1200, image.width].filter((l, i, t) => l <= image.width && t.indexOf(l) === i)}
+      sizes={tailles}
+      loading={prioritaire ? 'eager' : 'lazy'}
+      fetchpriority={prioritaire ? 'high' : undefined}
+      class="photo"
+    />
+  )
+}

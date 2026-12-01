@@ -220,6 +220,32 @@ img {
   margin-bottom: 1.75rem;
 }
 
+.hero-note {
+  margin: 1rem 0 0;
+  max-width: var(--largeur-texte);
+  color: var(--texte-doux);
+}
+
+.hero-grille {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--rayon);
+}
+
+@media (min-width: 64rem) {
+  .hero-grille {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+}
+
 .constat {
   border-top: 1px solid var(--gris-pale);
 }

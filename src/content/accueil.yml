@@ -1,14 +1,16 @@
 seo:
   titre: OPEN CORE — Accompagnement des acteurs culturels ruraux en Limousin
-  description: "Associations, mairies, tiers-lieux et petits théâtres de Haute-Vienne, Corrèze et Creuse : devenez autonomes, puis rayonnez, avec l'exigence des grandes scènes. Premier rendez-vous offert."
+  description: "Associations, mairies, tiers-lieux et petits théâtres de Haute-Vienne, Corrèze et Creuse : un accompagnement pour porter vos projets culturels en autonomie, et de l'aide pour trouver des financements."
 accroche: L'exigence des grandes scènes, au service de la culture rurale.
-sous_titre: "Associations, mairies, tiers-lieux, petits théâtres : devenez autonomes, puis rayonnez."
-photo: ""
+sous_titre: "Associations, mairies, tiers-lieux, petits théâtres : je vous accompagne pour porter vos projets culturels en autonomie."
+note_financement: "L'accompagnement ne doit rien coûter à votre structure : je vous aide à trouver des financements."
+photo: src/assets/photos/salle-gradins.jpg
+photo_alt: Salle comble pendant un concert, vue des gradins
 constat:
   titre: Le constat
-  texte: En milieu rural, l'isolement prive les acteurs culturels de compétences. OPEN CORE leur en donne les clés, sur place.
+  texte: En milieu rural, l'isolement complique l'accès aux compétences, aux financements et aux partenaires. Je vous accompagne dans vos démarches, chez vous.
 apercu:
-  titre: Devenir autonome, puis rayonner
+  titre: Un accompagnement en deux temps
   lien_texte: Découvrir l'accompagnement
 references:
   titre: Sur scène et en tournée avec

@@ -1,5 +1,6 @@
 ---
 import type { Accueil } from '../content/schemas';
+import Photo from './Photo.astro';
 
 interface Props {
   accueil: Accueil;
@@ -10,9 +11,13 @@ const { accueil, boutonRdv } = Astro.props;
 ---
 
 <section class="hero">
-  <div class="conteneur">
-    <h1>{accueil.accroche}</h1>
-    <p class="hero-sous-titre">{accueil.sous_titre}</p>
-    <a class="bouton-action" href="#contact">{boutonRdv}</a>
+  <div class:list={['conteneur', { 'hero-grille': accueil.photo }]}>
+    <div>
+      <h1>{accueil.accroche}</h1>
+      <p class="hero-sous-titre">{accueil.sous_titre}</p>
+      <a class="bouton-action" href="#contact">{boutonRdv}</a>
+      <p class="hero-note">{accueil.note_financement}</p>
+    </div>
+    <Photo chemin={accueil.photo} alt={accueil.photo_alt ?? ''} prioritaire />
   </div>
 </section>

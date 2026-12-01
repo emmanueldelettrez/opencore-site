@@ -3,7 +3,8 @@ seo:
   description: "25 ans de spectacle vivant, des Zéniths aux salles de village : coordination technique, régie de tournée et régie technique, de Patricia Kaas à Ibrahim Maalouf."
 titre: Parcours
 message: 25 ans de spectacle vivant, des Zéniths aux salles de village.
-photo: ""
+photo: src/assets/photos/royal-albert-hall.jpg
+photo_alt: Concert au Royal Albert Hall, à Londres
 experiences:
   - titre: Richard Walter Productions
     fonction: Coordinateur technique, tournées Zénith et Arena
