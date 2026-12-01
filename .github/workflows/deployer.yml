@@ -30,13 +30,8 @@ jobs:
       - run: npm ci
       - name: Tests (contenu, pages, règles)
         run: npm test
-      - name: Fabrication pour la mise en ligne
+      - name: Fabrication pour la mise en ligne (https://opencore.fr, à la racine)
         run: npx astro build
-        env:
-          # Phase de test : adresse GitHub Pages. À la bascule sur opencore.fr
-          # (fonction 8), supprimer ces deux lignes.
-          SITE_URL: https://emmanueldelettrez.github.io
-          SITE_BASE: /opencore-site
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
