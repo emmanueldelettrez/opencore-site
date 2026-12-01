@@ -1,0 +1,67 @@
+seo:
+  titre: Accompagnement — OPEN CORE
+  description: "Structuration, juridique, financements, sécurité des événements, puis rayonnement et entraide : un accompagnement sur mesure pour les acteurs culturels ruraux. Premier rendez-vous offert."
+titre: Accompagnement
+intro: Deux temps pour devenir autonome, puis rayonner. Et quand il faut un pro sur le terrain, la réalisation.
+temps:
+  - titre: Temps 1 — Structuration et autonomie
+    intro: Des bases solides pour avancer seul, sereinement.
+    axes:
+      - titre: Une structure solide, un cap clair.
+        resultat: Votre organisation vous laisse avancer sereinement, votre objectif est net, et vos outils numériques (IA comprise) travaillent pour vous.
+        icone: boussole
+      - titre: Le juridique et la compta sous contrôle.
+        resultat: Une forme juridique adaptée à votre activité, une comptabilité que vous tenez vous-même, en règle, et des imprévus administratifs qui ne vous déstabilisent plus.
+        icone: balance
+      - titre: Du pitch au jour J, vous pilotez.
+        resultat: Vous menez chaque projet de bout en bout, y compris avec plusieurs intervenants.
+        icone: calendrier
+      - titre: Vos dossiers, montés par vous.
+        resultat: "Subvention, financement, partenariat, mécénat : vous construisez seul chaque demande."
+        icone: dossier
+      - titre: Des ressources diversifiées.
+        resultat: Vous trouvez des financements extérieurs (subventions, partenariats) et développez vos ressources propres (activités payantes, adhérents).
+        icone: pieces
+      - titre: Un lieu aux normes, des événements maîtrisés.
+        resultat: "Accueil du public conforme à la réglementation ERP, dossiers de sécurité, plans de prévention : vous parlez le même langage que vos équipes techniques et vous organisez chaque date avec la rigueur des grandes scènes."
+        icone: bouclier
+  - titre: Temps 2 — Rayonnement et entraide
+    intro: Sortir de l'isolement et entraîner d'autres acteurs avec vous.
+    axes:
+      - titre: Vous allez chercher vos interlocuteurs.
+        resultat: "Partenaires ou simples curieux : vous les identifiez, les abordez avec aisance et défendez votre projet avec assurance. Pas une mise en relation, une compétence qui reste."
+        icone: megaphone
+      - titre: Vous fédérez.
+        resultat: Vous rassemblez d'autres acteurs autour d'un projet plus large que le vôtre, le structurez, répartissez les rôles et le menez à terme.
+        icone: reseau
+realisation:
+  titre: Réalisation — quand il faut un pro sur le terrain
+  intro: Le jour J, un professionnel des grandes scènes à vos côtés.
+  financement: Financées dans le budget de l'événement.
+  offres:
+    - titre: Régie générale de votre événement.
+      texte: Le déroulé, les équipes et la sécurité de votre événement, pilotés par un professionnel.
+    - titre: Coordination technique.
+      texte: Le lien entre vos besoins, les prestataires et le lieu, de la préparation au démontage.
+etapes:
+  titre: Comment ça marche
+  liste:
+    - titre: Premier rendez-vous offert, sur place.
+      texte: On se rencontre chez vous pour comprendre votre projet.
+    - titre: Démarrage offert.
+      texte: On vérifie ensemble la solidité du projet et on trouve le bon format.
+    - titre: Un format sur mesure.
+      texte: Un tarif au projet, ajusté à votre budget.
+financement:
+  titre: Qui finance ?
+  citation: "Notre accompagnement ne doit rien coûter à votre structure : on cherche ensemble qui le finance."
+  pistes:
+    - nom: Dispositifs publics (ex. DLA)
+      pour_qui: Associations employeuses
+      explication: Des dispositifs publics comme le DLA peuvent financer l'accompagnement des associations qui emploient des salariés.
+    - nom: Votre collectivité
+      pour_qui: Mairies et communautés de communes
+      explication: Pour toutes les associations du territoire.
+    - nom: Le budget de votre projet
+      pour_qui: Toutes les structures
+      explication: L'accompagnement et la réalisation intégrés à vos demandes de subvention.

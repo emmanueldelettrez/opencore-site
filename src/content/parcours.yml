@@ -1,0 +1,64 @@
+seo:
+  titre: Parcours — Emmanuel Delettrez, OPEN CORE
+  description: "25 ans de spectacle vivant, des Zéniths aux salles de village : coordination technique, régie de tournée et régie technique, de Patricia Kaas à Ibrahim Maalouf."
+titre: Parcours
+message: 25 ans de spectacle vivant, des Zéniths aux salles de village.
+photo: ""
+experiences:
+  - titre: Richard Walter Productions
+    fonction: Coordinateur technique, tournées Zénith et Arena
+    periode: 2019 → aujourd'hui
+    lien: ""
+    references:
+      - nom: Héritage Goldman
+        mis_en_avant: true
+      - nom: ZAZ
+        mis_en_avant: true
+      - nom: Patricia Kaas
+        mis_en_avant: true
+  - titre: Allo Floride
+    fonction: Régisseur de tournée
+    periode: 2016-2019
+    lien: ""
+    references:
+      - nom: Pfel & Greem (C2C)
+        mis_en_avant: false
+      - nom: Clément Bazin
+        mis_en_avant: false
+      - nom: Møme
+        mis_en_avant: false
+  - titre: Régie technique
+    fonction: ""
+    periode: 2015-2019
+    lien: ""
+    references:
+      - nom: Ibrahim Maalouf
+        mis_en_avant: true
+      - nom: Yann Tiersen
+        mis_en_avant: true
+      - nom: Feu! Chatterton
+        mis_en_avant: true
+      - nom: Gaël Faye
+        mis_en_avant: true
+      - nom: Timber Timbre
+        mis_en_avant: false
+  - titre: Belgique
+    fonction: Le Botanique (régie technique), Columban (régie de théâtre), conseils d'administration de Court-Circuit et Radio Panik
+    periode: 2011-2016
+    lien: ""
+    references: []
+  - titre: Événementiel
+    fonction: PRG, GL events
+    periode: 2008-2014
+    lien: ""
+    references: []
+partenaires:
+  titre: Ils m'ont fait confiance
+  liste:
+    - nom: Richard Walter Productions
+      periode: ""
+      lien: ""
+    - nom: Compagnie AlixM
+      periode: 2024-2026
+      lien: ""
+linkedin_texte: Voir le profil LinkedIn
