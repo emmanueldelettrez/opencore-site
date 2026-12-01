@@ -30,3 +30,8 @@ Task 2.1: Ruling: tests ajoutés au plan — ordre des sections (h2), titre/intr
 Task 2.1: Ruling: fonds alternés (Temps 1, Réalisation, Qui finance sur fond teinté), icônes gris anthracite dans un rond gris pâle, cuivre réservé au bouton, au liseré des offres Réalisation et à la citation — choix esthétique soumis sur captures — une couleur à changer
 Task 2.1: complete (commits 296c4d8..df5a0b0, tests: npm test →    Duration  1.10s (transform 51%, import 39%, tests 8%, worker 2%))
 Fonction 2: validée par Emmanuel (« go ») — fin de session selon SPEC (une fonction par session) ; cases de la tâche 2.1 cochées dans le plan
+Task 3.1: Ruling: fonction 3 enchaînée dans la même session — demande explicite d'Emmanuel (« enchaîne ») — aucun
+Task 3.1: Ruling: composant IntroPage (titre + intro + bouton de rendez-vous) créé et réutilisé par Accompagnement et Parcours — zéro doublon ; même ruling « bouton en tête de page » que la 2.1 — aucun
+Task 3.1: Ruling: composant LienLinkedIn ajouté (non listé au plan) — le plan exige un test de composant pour « LinkedIn absent → pas de lien » — aucun
+Task 3.1: Ruling: chaque expérience a un titre h2 (pas de titre de section : aucun champ prévu, pas de texte en dur) ; références affichées en pastilles, toutes au même poids ; liens externes sans nouvel onglet (rel="noopener") — un style à changer
+Task 3.1: Ruling: tests ajoutés — partenaire avec/sans lien et période, expérience sans fonction ni référence (Review Focus 1), titre/message/bouton, toutes les références, menu actif — aucun

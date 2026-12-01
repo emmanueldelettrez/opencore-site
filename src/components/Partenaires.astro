@@ -1,0 +1,25 @@
+---
+import type { Parcours } from '../content/schemas';
+
+interface Props {
+  partenaires: Parcours['partenaires'];
+}
+
+const { titre, liste } = Astro.props.partenaires;
+---
+
+<section class="section">
+  <div class="conteneur">
+    <h2>{titre}</h2>
+    <ul class="partenaires">
+      {
+        liste.map((p) => (
+          <li>
+            <span class="partenaire-nom">{p.lien ? <a href={p.lien} rel="noopener">{p.nom}</a> : p.nom}</span>
+            {p.periode && <span class="partenaire-periode">{p.periode}</span>}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+---
+import Experience from '../../components/Experience.astro';
+import IntroPage from '../../components/IntroPage.astro';
+import LienLinkedIn from '../../components/LienLinkedIn.astro';
+import Partenaires from '../../components/Partenaires.astro';
+import Base from '../../layouts/Base.astro';
+import { chargerContenu } from '../../lib/contenu';
+
+const parcours = chargerContenu('parcours');
+const commun = chargerContenu('commun');
+const coordonnees = chargerContenu('coordonnees');
+---
+
+<Base titre={parcours.seo.titre} description={parcours.seo.description} pageActive="parcours">
+  <IntroPage titre={parcours.titre} intro={parcours.message} boutonRdv={commun.bouton_rdv} />
+  <section class="section section-alt">
+    <div class="conteneur etroit">
+      <ol class="frise">
+        {parcours.experiences.map((e) => <Experience experience={e} />)}
+      </ol>
+      <LienLinkedIn url={coordonnees.linkedin} texte={parcours.linkedin_texte} />
+    </div>
+  </section>
+  <Partenaires partenaires={parcours.partenaires} />
+</Base>

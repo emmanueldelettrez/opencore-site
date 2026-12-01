@@ -1,6 +1,7 @@
 ---
 import Etapes from '../../components/Etapes.astro';
 import Financement from '../../components/Financement.astro';
+import IntroPage from '../../components/IntroPage.astro';
 import Realisation from '../../components/Realisation.astro';
 import Temps from '../../components/Temps.astro';
 import Base from '../../layouts/Base.astro';
@@ -11,13 +12,7 @@ const commun = chargerContenu('commun');
 ---
 
 <Base titre={accompagnement.seo.titre} description={accompagnement.seo.description} pageActive="accompagnement">
-  <section class="hero">
-    <div class="conteneur">
-      <h1>{accompagnement.titre}</h1>
-      <p class="hero-sous-titre">{accompagnement.intro}</p>
-      <a class="bouton-action" href="#contact">{commun.bouton_rdv}</a>
-    </div>
-  </section>
+  <IntroPage titre={accompagnement.titre} intro={accompagnement.intro} boutonRdv={commun.bouton_rdv} />
   {accompagnement.temps.map((t, i) => <Temps temps={t} alt={i % 2 === 0} />)}
   <Realisation realisation={accompagnement.realisation} />
   <Etapes etapes={accompagnement.etapes} />
