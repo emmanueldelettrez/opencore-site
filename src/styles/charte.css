@@ -348,6 +348,6 @@ img {
   }
 
   .logo img {
-    width: min(76rem, 100%);
+    width: min(61rem, 100%);
   }
 }
