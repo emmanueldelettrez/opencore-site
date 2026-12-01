@@ -243,7 +243,7 @@
 
 **Interfaces :** `photoDepuisChemin(chemin: string | undefined): ImageMetadata | undefined` résout un chemin `src/assets/photos/…` via `import.meta.glob` (eager). `Photo.astro` (props `{ chemin?: string; alt: string }`) utilise `<Picture>` d'Astro (formats avif/webp) et ne rend rien si `chemin` est absent.
 
-- [ ] **Step 1 : tests** : `Photo` sans `chemin` → chaîne vide ; avec une photo de fixture → `<picture>` contenant une `<img` avec `alt`, `width`, `height` et `loading="lazy"` (sauf en Hero : `loading="eager"`).
-- [ ] **Step 2 :** FAIL → implémenter → PASS.
-- [ ] **Step 3 :** Emmanuel indique où sont ses photos pro ; il en choisit 1 à 3 ; on les ajoute via l'admin.
-- [ ] **Step 4 :** captures, Lighthouse ≥ 95, validation. **Commit + push.** **Fin de session.**
+- [x] **Step 1 : tests** : `Photo` sans `chemin` → chaîne vide ; avec une photo de fixture → `<picture>` contenant une `<img` avec `alt`, `width`, `height` et `loading="lazy"` (sauf en Hero : `loading="eager"`).
+- [x] **Step 2 :** FAIL → implémenter → PASS.
+- [x] **Step 3 :** Emmanuel indique où sont ses photos pro ; il en choisit 1 à 3 ; on les ajoute via l'admin.
+- [x] **Step 4 :** captures, Lighthouse ≥ 95, validation. **Commit + push.** **Fin de session.**
