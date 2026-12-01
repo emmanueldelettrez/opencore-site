@@ -207,7 +207,7 @@
 - [x] **Step 2 :** FAIL si un lien n'utilise pas `lien()` → corriger → PASS.
 - [x] **Step 3 :** workflow sur `push` vers `main` : Node 22, `npm ci`, `npm test`, build avec `SITE_BASE` (variable du dépôt, valeur `/opencore-site` pendant le test), `actions/upload-pages-artifact`, `actions/deploy-pages`. Si les tests échouent, rien n'est publié.
 - [x] **Step 4 : validations d'Emmanuel**, une par une : (a) passage du dépôt en public ; (b) fusion de la branche de travail sur `main` (pull request) ; (c) activation de Pages (source : GitHub Actions).
-- [ ] **Step 5 :** ouvrir `https://emmanueldelettrez.github.io/opencore-site/` ; Emmanuel teste sur son téléphone, formulaire compris.
+- [x] **Step 5 :** ouvrir `https://emmanueldelettrez.github.io/opencore-site/` ; Emmanuel teste sur son téléphone, formulaire compris.
 - [ ] **Step 6 : commit + push** `feat: mise en ligne GitHub Pages`. **Fin de session.**
 
 ## Fonction 7 — Admin Pages CMS
@@ -226,10 +226,10 @@
 
 ### Task 8.1 — sauvegardes puis bascule
 
-- [ ] **Step 1 : sauvegarde Wix** : captures pleine page de chaque page de `opencorefr.wixsite.com/website` + textes dans `docs/sauvegardes/wix/`.
-- [ ] **Step 2 : sauvegarde DNS IONOS** : Emmanuel exporte ou capture la zone DNS complète d'opencore.fr ; la capture va dans `docs/sauvegardes/` (sans identifiant client).
-- [ ] **Step 3 :** relever les enregistrements mail (MX, SPF, etc.). Ils ne changeront pas.
-- [ ] **Step 4 : validation d'Emmanuel** sur la liste exacte des modifications. Les adresses IP et la cible de GitHub Pages sont relevées dans la doc GitHub du jour. On ne touche qu'à `@` et `www`.
+- [ ] **Step 1 (reportée : le site Wix reste intact à son adresse, à faire avant toute suppression) : sauvegarde Wix** : captures pleine page de chaque page de `opencorefr.wixsite.com/website` + textes dans `docs/sauvegardes/wix/`.
+- [x] **Step 2 : sauvegarde DNS IONOS** : Emmanuel exporte ou capture la zone DNS complète d'opencore.fr ; la capture va dans `docs/sauvegardes/` (sans identifiant client).
+- [x] **Step 3 :** relever les enregistrements mail (MX, SPF, etc.). Ils ne changeront pas.
+- [x] **Step 4 : validation d'Emmanuel** sur la liste exacte des modifications. Les adresses IP et la cible de GitHub Pages sont relevées dans la doc GitHub du jour. On ne touche qu'à `@` et `www`.
 - [ ] **Step 5 :** Emmanuel applique les modifications chez IONOS (guidage pas à pas). Domaine personnalisé `opencore.fr` réglé dans GitHub Pages. Variable `SITE_BASE` → `/`. Https forcé.
 - [ ] **Step 6 : vérifications** : `https://opencore.fr` et `https://www.opencore.fr` servent le nouveau site ; un mail de test envoyé à contact@opencore.fr arrive ; le formulaire arrive.
 - [ ] **Step 7 :** déconnecter le domaine côté Wix (validation d'Emmanuel). Inscrire le site sur Google Search Console et soumettre `sitemap-index.xml`.
