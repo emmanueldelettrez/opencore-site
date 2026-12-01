@@ -1,0 +1,27 @@
+# SDD ledger — plan: docs/superpowers/plans/2026-12-01-site-opencore.md
+Setup: Ruling: titres « Tâche X.Y » renommés « Task X.Y » — les scripts d'exécution exigent le mot anglais — aucun coût
+Setup: Ruling: exécution sur la branche claude/admiring-thompson-smhk0x sans worktree séparé — branche de travail dédiée, pas main — aucun
+Pre-flight: 1.2 produit chargerContenu/lien/lienTel/referencesMisesEnAvant/types ; 1.3 les consomme tels quels — OK. 1.3 produit Base/BlocContact/Icone ; fonctions 2-5 les consomment — OK. 4.1 ajoute contact.formulaire + schéma merci ; 5.1 ajoute mentions — schemas déclarés tôt avec ces noms — OK.
+Task 1.1: Ruling: Astro 7.4.13 + Vitest 5.1.2 au lieu d'Astro 5.18 + Vitest 3 — Astro 5 a 13 failles publiées non corrigées (dont 1 critique), Astro 7 : 0 ; API vérifiées présentes (getViteConfig, experimental_AstroContainer, astro/zod avec zod 4) — si l'API Astro 7 diffère ailleurs : un peu de temps d'adaptation
+Task 1.1: Ruling: logo = « OPEN CORE LOGO copy.svg » (version propre, classes CSS) → src/assets/logo/logo-opencore.svg ; l'autre svg a des traits parasites, supprimé ; emblème OC2.png (O + circuits, conforme à la spec) gardé pour favicon/aperçu — aucun
+Task 1.1: Ruling: charte = gris du logo #828282 / #c5c5c5 / #e8e8e8 ; texte anthracite ; couleur d'action cuivre — choix esthétique soumis à Emmanuel sur captures — une couleur à changer
+Task 1.1: complete (commits e7c133d..8f1dd65, tests: npx vitest run →    Duration  149ms (import 44%, transform 23%, worker 17%, tests 15%, environment 1%))
+Task 1.2: Ruling: champs ajoutés au plan — accueil.sous_titre (qui est concerné, lisible en < 1 min, but de la spec §1) et contact.libelle_mail (le bloc contact affiche le mail) — 2 champs de plus dans l'admin
+Task 1.2: Ruling: partenaires.liste.periode rendu facultatif — la spec ne donne pas de période pour Richard Walter Productions — aucun
+Task 1.2: Ruling: champs facultatifs vides ("" ou null) traités comme absents — Pages CMS écrit "" pour un champ vidé (Review Focus 1) — aucun
+Task 1.2: Ruling: tests ajoutés — chaque fichier .yml valide + YAML mal écrit → message nommant le fichier — a attrapé une vraie erreur de guillemets dans accueil.yml — aucun
+Task 1.2: complete (commits 8f1dd65..341f5a7, tests: npx vitest run tests/unite →    Duration  282ms (import 48%, tests 30%, transform 15%, worker 7%))
+Task 1.3: Ruling: favicon + icône Apple générés depuis l'emblème OC2 (getImage, 64 et 180 px) — l'emblème correspond à la description du logo dans la spec — aucun
+Task 1.3: Ruling: CSS intégré dans la page par Astro (petit fichier) — pas de requête en plus, bon pour les connexions rurales — aucun
+Task 1.3: Ruling: aria-label du menu = nom du site (coordonnees.nom) plutôt qu'un texte en dur — règle « aucun texte en dur » — aucun
+Task 1.3: complete (commits 341f5a7..f1262f0, tests: npm test →    Duration  819ms (import 45%, transform 41%, tests 11%, worker 3%))
+Task 1.4: Ruling: colonnes de texte étroites alignées à gauche sur la grille (au lieu de centrées) — cohérence visuelle vue sur capture ordinateur — aucun
+Task 1.4: Ruling: push sur la branche de travail avant la validation d'Emmanuel — protège le travail (conteneur éphémère), rien n'est en ligne ni fusionné — aucun
+Note: revue finale de toute la branche prévue avant la fusion sur main (fonction 6), pas à chaque fonction
+Task 1.4: complete (commits f1262f0..5c6cf1f, tests: npm test →    Duration  881ms (import 45%, transform 43%, tests 10%, worker 3%))
+Task 1.4: retour Emmanuel — logo agrandi : 16rem mobile (≈256 px, était 176), 21rem ordinateur (≈336 px, était 208)
+Task 1.4: retour Emmanuel — logo encore agrandi (pleine largeur mobile, max 22rem ; 28rem ordinateur) et titre principal réduit (clamp 1.6rem–2.6rem au lieu de 2rem–3.5rem) : le logo domine le titre
+Task 1.4: retour Emmanuel — logo ordinateur 38rem (≈608 px, était 448)
+Task 1.4: retour Emmanuel — logo ordinateur ×2 (≈1216 px) : pleine largeur, menu dessous ; largeur du site 80rem et marges ordinateur 2rem pour que tout reste aligné — Ruling: largeur globale du site élargie (68→80rem) pour permettre le ×2 demandé sans désaligner l'en-tête — sections un peu plus larges sur grand écran
+Task 1.4: retour Emmanuel — logo ordinateur −20 % (61rem ≈ 976 px), menu toujours dessous
+Fonction 1: validée par Emmanuel (« go ») — fin de session selon SPEC (une fonction par session). Ruling: journal copié dans docs/superpowers/plans/2026-12-01-site-opencore.journal.md et cases de la fonction 1 cochées dans le plan — le dossier .superpowers/ est ignoré par git et le conteneur est éphémère : la session suivante doit retrouver l'état — aucun

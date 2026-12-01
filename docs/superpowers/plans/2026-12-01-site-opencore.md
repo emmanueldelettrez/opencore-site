@@ -48,11 +48,11 @@
 **Interfaces :**
 - Produces : `npm test` = `astro build && vitest run` ; `npm run dev` ; `npm run captures` (tâche 1.4). `astro.config.mjs` : `site: 'https://opencore.fr'`, `base: process.env.SITE_BASE ?? '/'`, `trailingSlash: 'always'`, `output: 'static'`.
 
-- [ ] **Step 1 :** `npm init`, installer `astro@5.18`, `yaml`, `vitest@3`, `node-html-parser`. `vitest.config.ts` utilise `getViteConfig` de `astro/config`. `.gitignore` : `node_modules/`, `dist/`, `.astro/`, `captures/`.
-- [ ] **Step 2 : test** `tests/unite/outillage.test.ts` → `expect(1 + 1).toBe(2)` (vérifie que Vitest tourne dans la config Astro).
-- [ ] **Step 3 :** `npx vitest run` → PASS.
-- [ ] **Step 4 : logo.** Télécharger depuis Google Drive (connecteur) `OPEN CORE LOGO.svg` (id `1n0zNfPtdjIczonrLHyzAeei_4H-j5FaI`) et la version typo `OPEN CORE LOGO copy.svg` (id `1cDVKjVqg7bZVqbZM2668i2UZ_cjU3Z4C`) vers `src/assets/logo/`. Les ouvrir, noter les gris exacts utilisés : ils deviennent les couleurs de la charte (tâche 1.3).
-- [ ] **Step 5 : commit** `chore: socle Astro + outillage de test`.
+- [x] **Step 1 :** `npm init`, installer `astro@5.18`, `yaml`, `vitest@3`, `node-html-parser`. `vitest.config.ts` utilise `getViteConfig` de `astro/config`. `.gitignore` : `node_modules/`, `dist/`, `.astro/`, `captures/`.
+- [x] **Step 2 : test** `tests/unite/outillage.test.ts` → `expect(1 + 1).toBe(2)` (vérifie que Vitest tourne dans la config Astro).
+- [x] **Step 3 :** `npx vitest run` → PASS.
+- [x] **Step 4 : logo.** Télécharger depuis Google Drive (connecteur) `OPEN CORE LOGO.svg` (id `1n0zNfPtdjIczonrLHyzAeei_4H-j5FaI`) et la version typo `OPEN CORE LOGO copy.svg` (id `1cDVKjVqg7bZVqbZM2668i2UZ_cjU3Z4C`) vers `src/assets/logo/`. Les ouvrir, noter les gris exacts utilisés : ils deviennent les couleurs de la charte (tâche 1.3).
+- [x] **Step 5 : commit** `chore: socle Astro + outillage de test`.
 
 ### Task 1.2 — contenu séparé et validé
 
@@ -78,17 +78,17 @@
 - `icone` est une liste fermée : `boussole, balance, calendrier, dossier, pieces, bouclier, megaphone, reseau, outils, cle, ampoule, micro`.
 - `accompagnement` contient le texte de l'aperçu de l'Accueil (titres et intros des Temps, intro de Réalisation) : rien n'est dupliqué dans `accueil.yml`.
 
-- [ ] **Step 1 : tests.**
+- [x] **Step 1 : tests.**
   - `contenu.test.ts` :
     - `chargerContenu('accompagnement')` → `temps.length === 2` ; `temps[0].axes.length === 6` ; `temps[1].axes.length === 2` ; `temps[0].axes[3].titre === 'Vos dossiers, montés par vous.'` ; `realisation.offres.length === 2` ; `etapes.liste.length === 3` ; `financement.pistes.length === 3`.
     - `chargerContenu('coordonnees').telephone === '06 10 57 82 09'`.
     - `chargerContenu('accueil', 'tests/fixtures/invalide')` lève une erreur dont le message contient `accueil.yml` et `accroche`.
   - `lien.test.ts` : `lien('/parcours/', '/') === '/parcours/'` ; `lien('/parcours/', '/opencore-site/') === '/opencore-site/parcours/'` ; `lien('/', '/opencore-site') === '/opencore-site/'` ; `lienTel('06 10 57 82 09') === 'tel:+33610578209'`.
   - `references.test.ts` : avec une fixture de 2 expériences (A : X oui, Y non ; B : Z oui) → `['X', 'Z']` ; sans aucun « oui » → `[]`.
-- [ ] **Step 2 :** `npx vitest run tests/unite` → FAIL (modules absents).
-- [ ] **Step 3 :** écrire `schemas.ts`, `contenu.ts`, `lien.ts`, `references.ts`, puis les fichiers YAML en recopiant SPEC.md §3 mot pour mot. Les références mises en avant sont celles de la conception, §9. La fixture `invalide/accueil.yml` a une `accroche` vide (`z.string().min(1)`).
-- [ ] **Step 4 :** `npx vitest run tests/unite` → PASS.
-- [ ] **Step 5 : commit** `feat: contenu séparé et validé`.
+- [x] **Step 2 :** `npx vitest run tests/unite` → FAIL (modules absents).
+- [x] **Step 3 :** écrire `schemas.ts`, `contenu.ts`, `lien.ts`, `references.ts`, puis les fichiers YAML en recopiant SPEC.md §3 mot pour mot. Les références mises en avant sont celles de la conception, §9. La fixture `invalide/accueil.yml` a une `accroche` vide (`z.string().min(1)`).
+- [x] **Step 4 :** `npx vitest run tests/unite` → PASS.
+- [x] **Step 5 : commit** `feat: contenu séparé et validé`.
 
 ### Task 1.3 — charte, gabarit et page d'Accueil
 
@@ -104,17 +104,17 @@
   - `BlocContact.astro` (props `{ contact: Contact; coordonnees: Coordonnees }`) : à cette étape, téléphone cliquable, mail et zone. Le formulaire arrive à la fonction 4.
 - Charte : les gris du logo, une seule couleur d'action pour le bouton de rendez-vous, polices système, base de 16 px minimum, colonne lisible (≈ 65 caractères), mise en page pensée d'abord pour le mobile. Les mots longs se coupent (`overflow-wrap: anywhere` sur les titres).
 
-- [ ] **Step 1 : tests de composants** (rendu avec `experimental_AstroContainer`) :
+- [x] **Step 1 : tests de composants** (rendu avec `experimental_AstroContainer`) :
   - `BandeauReferences` avec `noms: []` → rendu vide (chaîne sans `<section`).
   - `BandeauReferences` avec `noms: ['ZAZ', 'Patricia Kaas']` → contient les deux noms et un lien vers `lien('/parcours/')`.
   - `Hero` sans `photo` → aucun `<img` ; avec le bouton → `href="#contact"`.
-- [ ] **Step 2 : tests du site fabriqué** (lisent `dist/`) :
+- [x] **Step 2 : tests du site fabriqué** (lisent `dist/`) :
   - `regles.test.ts`, pour chaque `dist/**/*.html` : aucun `<script` hors `application/ld+json` ; aucun `src=`/`href=` de `<img>`, `<link>`, `<source>` commençant par `http` ; aucun attribut `href=""`.
   - `accueil.test.ts` : `dist/index.html` contient l'`accroche` de `accueil.yml`, le `bouton_rdv` avec `href="#contact"`, un élément `id="contact"`, un lien `tel:+33610578209`, et les 7 noms mis en avant.
-- [ ] **Step 3 :** `npm test` → FAIL.
-- [ ] **Step 4 :** écrire la charte, le gabarit, les composants et `index.astro`. L'Accueil contient, dans l'ordre : Hero, Constat, ApercuOffre (2 Temps + Réalisation, liens vers `/accompagnement/`), BandeauReferences.
-- [ ] **Step 5 :** `npm test` → PASS.
-- [ ] **Step 6 : commit** `feat: gabarit et page d'Accueil`.
+- [x] **Step 3 :** `npm test` → FAIL.
+- [x] **Step 4 :** écrire la charte, le gabarit, les composants et `index.astro`. L'Accueil contient, dans l'ordre : Hero, Constat, ApercuOffre (2 Temps + Réalisation, liens vers `/accompagnement/`), BandeauReferences.
+- [x] **Step 5 :** `npm test` → PASS.
+- [x] **Step 6 : commit** `feat: gabarit et page d'Accueil`.
 
 ### Task 1.4 — captures et contrôle mobile (outil réutilisé à chaque fonction)
 
@@ -124,10 +124,10 @@
 **Interfaces :**
 - Produces : `npm run captures`. Le script lance `astro preview` et parcourt toutes les pages de `dist/`. À 320 px, il vérifie que `document.documentElement.scrollWidth <= 320` et sort avec le code 1 sinon. Il enregistre `captures/<page>-mobile.png` (375×812, deviceScaleFactor 2) et `captures/<page>-ordi.png` (1280×800, deviceScaleFactor 2), avec la page entière.
 
-- [ ] **Step 1 :** remplacer temporairement l'accroche par un mot de 60 caractères sans espace, puis `npm run build && npm run captures` → doit échouer (code 1) si la coupure des mots longs est retirée. Remettre l'accroche.
-- [ ] **Step 2 :** `npm run build && npm run captures` → code 0, captures créées.
-- [ ] **Step 3 :** envoyer à Emmanuel `captures/accueil-mobile.png` et `captures/accueil-ordi.png`, attendre sa validation, intégrer ses retours.
-- [ ] **Step 4 : commit + push** `feat: contrôle mobile et captures`. **Fin de session.**
+- [x] **Step 1 :** remplacer temporairement l'accroche par un mot de 60 caractères sans espace, puis `npm run build && npm run captures` → doit échouer (code 1) si la coupure des mots longs est retirée. Remettre l'accroche.
+- [x] **Step 2 :** `npm run build && npm run captures` → code 0, captures créées.
+- [x] **Step 3 :** envoyer à Emmanuel `captures/accueil-mobile.png` et `captures/accueil-ordi.png`, attendre sa validation, intégrer ses retours.
+- [x] **Step 4 : commit + push** `feat: contrôle mobile et captures`. **Fin de session.**
 
 ---
 
