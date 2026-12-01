@@ -337,7 +337,11 @@ img {
     padding: 5rem 0 4.5rem;
   }
 
+  .logo {
+    max-width: 38rem;
+  }
+
   .logo img {
-    width: 28rem;
+    width: 38rem;
   }
 }
