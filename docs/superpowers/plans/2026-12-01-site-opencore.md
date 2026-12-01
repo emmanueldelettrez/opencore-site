@@ -230,7 +230,7 @@
 - [x] **Step 2 : sauvegarde DNS IONOS** : Emmanuel exporte ou capture la zone DNS complète d'opencore.fr ; la capture va dans `docs/sauvegardes/` (sans identifiant client).
 - [x] **Step 3 :** relever les enregistrements mail (MX, SPF, etc.). Ils ne changeront pas.
 - [x] **Step 4 : validation d'Emmanuel** sur la liste exacte des modifications. Les adresses IP et la cible de GitHub Pages sont relevées dans la doc GitHub du jour. On ne touche qu'à `@` et `www`.
-- [ ] **Step 5 :** Emmanuel applique les modifications chez IONOS (guidage pas à pas). Domaine personnalisé `opencore.fr` réglé dans GitHub Pages. Variable `SITE_BASE` → `/`. Https forcé.
+- [x] **Step 5 :** Emmanuel applique les modifications chez IONOS (guidage pas à pas). Domaine personnalisé `opencore.fr` réglé dans GitHub Pages. Variable `SITE_BASE` → `/`. Https forcé.
 - [x] **Step 6 : vérifications** : `https://opencore.fr` et `https://www.opencore.fr` servent le nouveau site ; un mail de test envoyé à contact@opencore.fr arrive ; le formulaire arrive.
 - [x] **Step 7 :** déconnecter le domaine côté Wix (validation d'Emmanuel). Inscrire le site sur Google Search Console et soumettre `sitemap-index.xml`.
 - [x] **Step 8 : commit + push** `docs: bascule opencore.fr`. **Fin de session.**
