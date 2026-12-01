@@ -1,0 +1,52 @@
+# Mise en ligne du site sur GitHub Pages, à chaque modification de la branche main
+# (y compris depuis l'admin Pages CMS).
+# Les tests passent d'abord : s'ils échouent, rien n'est publié et le site
+# en ligne reste sur la version précédente (GitHub envoie un mail d'échec).
+name: Mettre en ligne
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  fabriquer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tests (contenu, pages, règles)
+        run: npm test
+      - name: Fabrication pour la mise en ligne
+        run: npx astro build
+        env:
+          # Variables du dépôt (Settings → Secrets and variables → Actions → Variables).
+          # Vides : site servi sur https://opencore.fr à la racine.
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_BASE: ${{ vars.SITE_BASE }}
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  publier:
+    needs: fabriquer
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4
