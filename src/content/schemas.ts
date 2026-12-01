@@ -104,6 +104,7 @@ export const schemas = {
     seo,
     accroche: texte,
     sous_titre: texte,
+    note_financement: texte,
     photo: facultatif,
     constat: z.object({ titre: texte, texte }),
     apercu: z.object({ titre: texte, lien_texte: texte }),

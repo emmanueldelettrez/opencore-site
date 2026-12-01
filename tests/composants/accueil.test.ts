@@ -45,4 +45,11 @@ describe('Hero', () => {
     });
     expect(html).toMatch(/href="#contact"[^>]*>\s*Demander un rendez-vous/);
   });
+
+  it('affiche la note sur le financement sous le bouton', async () => {
+    const html = await container.renderToString(Hero, {
+      props: { accueil: { ...accueil, note_financement: 'Je vous aide à trouver des financements.' }, boutonRdv: 'Prendre rendez-vous' },
+    });
+    expect(html).toMatch(/Prendre rendez-vous[\s\S]*Je vous aide à trouver des financements\./);
+  });
 });
