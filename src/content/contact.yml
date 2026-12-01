@@ -3,3 +3,22 @@ intro: Premier rendez-vous offert, sur place. Appelez ou écrivez, on vous répo
 libelle_telephone: Téléphone
 libelle_mail: Mail
 libelle_zone: Zone d'intervention
+formulaire:
+  cle_acces: ""
+  sujet: Nouvelle demande depuis opencore.fr
+  libelles:
+    nom: Votre nom
+    structure: Votre structure
+    type: Type de structure
+    commune: Commune
+    joignable: Téléphone ou mail
+    message: Votre projet en quelques mots
+  type_invite: Choisir…
+  types:
+    - Association
+    - Mairie / collectivité
+    - Tiers-lieu
+    - Théâtre
+    - Autre
+  bouton: Envoyer ma demande
+  note_confidentialite: "Votre message nous parvient par mail, via le service Web3Forms. Aucun cookie, aucun suivi."

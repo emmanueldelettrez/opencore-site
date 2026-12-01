@@ -517,6 +517,85 @@ img {
   font-weight: 800;
 }
 
+.contact-grille {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.contact-infos > * {
+  max-width: var(--largeur-texte);
+}
+
+.formulaire {
+  display: grid;
+  gap: 0.35rem;
+  max-width: var(--largeur-texte);
+}
+
+.formulaire label {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.75rem;
+  border: 2px solid var(--gris-clair);
+  border-radius: var(--rayon);
+  background: var(--fond);
+  color: var(--texte);
+  font: inherit;
+}
+
+.formulaire textarea {
+  resize: vertical;
+}
+
+.formulaire input:focus-visible,
+.formulaire select:focus-visible,
+.formulaire textarea:focus-visible {
+  outline: 3px solid var(--action);
+  outline-offset: 2px;
+}
+
+.formulaire button {
+  margin-top: 1.25rem;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.formulaire button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.formulaire-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.9375rem;
+  color: var(--gris-clair);
+}
+
+/* Champ piège anti-robots : invisible pour les visiteurs. */
+.piege {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (min-width: 64rem) {
+  .contact-grille {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+}
+
 /* ---------- Pied de page ---------- */
 .pied {
   background: var(--fond-sombre);

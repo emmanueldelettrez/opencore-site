@@ -5,6 +5,7 @@ import BlocContact from '../components/BlocContact.astro';
 import EnTete from '../components/EnTete.astro';
 import PiedDePage from '../components/PiedDePage.astro';
 import { chargerContenu } from '../lib/contenu';
+import { lien } from '../lib/lien';
 import '../styles/charte.css';
 
 interface Props {
@@ -19,6 +20,7 @@ const coordonnees = chargerContenu('coordonnees');
 const contact = chargerContenu('contact');
 const favicon = await getImage({ src: embleme, width: 64, height: 64, format: 'png' });
 const iconeApple = await getImage({ src: embleme, width: 180, height: 180, format: 'png' });
+const urlMerci = new URL(lien('/merci/'), Astro.site).href;
 ---
 
 <!doctype html>
@@ -36,7 +38,7 @@ const iconeApple = await getImage({ src: embleme, width: 180, height: 180, forma
     <main>
       <slot />
     </main>
-    <BlocContact contact={contact} coordonnees={coordonnees} />
+    <BlocContact contact={contact} coordonnees={coordonnees} urlMerci={urlMerci} />
     <PiedDePage commun={commun} coordonnees={coordonnees} />
   </body>
 </html>

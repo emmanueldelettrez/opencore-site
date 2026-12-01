@@ -58,7 +58,26 @@ export const schemas = {
     libelle_telephone: texte,
     libelle_mail: texte,
     libelle_zone: texte,
+    formulaire: z.object({
+      /** Clé Web3Forms : publique par conception (elle figure dans la page). */
+      cle_acces: texte,
+      sujet: texte,
+      libelles: z.object({
+        nom: texte,
+        structure: texte,
+        type: texte,
+        commune: texte,
+        joignable: texte,
+        message: texte,
+      }),
+      type_invite: texte,
+      types: z.array(texte).min(1),
+      bouton: texte,
+      note_confidentialite: texte,
+    }),
   }),
+
+  merci: z.object({ seo, titre: texte, texte, lien_retour: texte }),
 
   accueil: z.object({
     seo,
@@ -125,3 +144,4 @@ export type Contact = z.infer<typeof schemas.contact>;
 export type Accueil = z.infer<typeof schemas.accueil>;
 export type Accompagnement = z.infer<typeof schemas.accompagnement>;
 export type Parcours = z.infer<typeof schemas.parcours>;
+export type Merci = z.infer<typeof schemas.merci>;
