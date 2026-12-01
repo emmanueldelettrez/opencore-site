@@ -66,8 +66,8 @@ Emmanuel, non développeur, est le seul éditeur : il modifie tous les textes lu
 3. **Parcours.**
 4. **Bloc contact + formulaire + page merci** (envoi réel testé vers contact@opencore.fr).
 5. **Mentions légales + référencement.**
-6. **Admin Pages CMS** : Emmanuel modifie un texte et le voit changer.
-7. **Mise en ligne de test** (dépôt public, GitHub Pages).
+6. **Mise en ligne de test** (dépôt public, GitHub Pages).
+7. **Admin Pages CMS** : Emmanuel modifie un texte et le voit changer en ligne.
 8. **Bascule opencore.fr** (sauvegardes, DNS, Search Console).
 9. **Photos**, dès qu'elles sont fournies (peut s'insérer à tout moment).
 
