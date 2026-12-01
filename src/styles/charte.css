@@ -129,7 +129,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 0.25rem 1.5rem;
-  padding-top: 0.75rem;
+  padding-top: 1rem;
   padding-bottom: 0.25rem;
 }
 
@@ -140,7 +140,7 @@ img {
 }
 
 .logo img {
-  width: 11rem;
+  width: min(16rem, 100%);
   height: auto;
   display: block;
 }
@@ -336,6 +336,6 @@ img {
   }
 
   .logo img {
-    width: 13rem;
+    width: 21rem;
   }
 }
