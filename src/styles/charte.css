@@ -642,3 +642,36 @@ img {
     width: min(61rem, 100%);
   }
 }
+
+/* ---------- Mentions légales ---------- */
+.mentions h2 {
+  margin-top: 2.25rem;
+  font-size: 1.35rem;
+}
+
+.mentions dl {
+  display: grid;
+  gap: 0 1rem;
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .mentions dl {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+}
+
+.mentions dt {
+  font-weight: 700;
+}
+
+.mentions dd {
+  margin: 0;
+}
+
+.mentions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

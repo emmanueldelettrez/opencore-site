@@ -1,0 +1,17 @@
+seo:
+  titre: Mentions légales — OPEN CORE
+  description: "Mentions légales du site opencore.fr : éditeur, hébergeur et données personnelles."
+titre: Mentions légales
+libelles:
+  editeur: Éditeur du site
+  siren: SIREN
+  telephone: Téléphone
+  mail: Mail
+  directeur: Directeur de la publication
+  hebergeur: Hébergeur
+  donnees: Données personnelles
+  droits: "Pour consulter ou faire effacer vos données :"
+hebergeur:
+  nom: GitHub, Inc. (GitHub Pages)
+  adresse: 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
+texte_donnees: "Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi. Les messages du formulaire de contact sont transmis par mail via le service Web3Forms, sans être stockés sur ce site."

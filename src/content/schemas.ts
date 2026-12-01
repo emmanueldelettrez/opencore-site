@@ -79,6 +79,23 @@ export const schemas = {
 
   merci: z.object({ seo, titre: texte, texte, lien_retour: texte }),
 
+  mentions: z.object({
+    seo,
+    titre: texte,
+    libelles: z.object({
+      editeur: texte,
+      siren: texte,
+      telephone: texte,
+      mail: texte,
+      directeur: texte,
+      hebergeur: texte,
+      donnees: texte,
+      droits: texte,
+    }),
+    hebergeur: z.object({ nom: texte, adresse: texte }),
+    texte_donnees: texte,
+  }),
+
   accueil: z.object({
     seo,
     accroche: texte,
@@ -145,3 +162,4 @@ export type Accueil = z.infer<typeof schemas.accueil>;
 export type Accompagnement = z.infer<typeof schemas.accompagnement>;
 export type Parcours = z.infer<typeof schemas.parcours>;
 export type Merci = z.infer<typeof schemas.merci>;
+export type Mentions = z.infer<typeof schemas.mentions>;
