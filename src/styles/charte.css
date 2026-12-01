@@ -97,8 +97,9 @@ img {
   padding: 0 var(--marge);
 }
 
-.conteneur.etroit {
-  max-width: calc(var(--largeur-texte) + 2 * var(--marge));
+/* Colonne de texte lisible, alignée sur le même bord gauche que le reste. */
+.conteneur.etroit > * {
+  max-width: var(--largeur-texte);
 }
 
 .section {
