@@ -51,7 +51,7 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(2rem, 7vw, 3.5rem);
+  font-size: clamp(1.6rem, 5.5vw, 2.6rem);
   font-weight: 800;
 }
 
@@ -134,13 +134,15 @@ img {
 }
 
 .logo {
-  display: inline-flex;
+  display: flex;
+  flex: 1 1 18rem;
+  max-width: 28rem;
   align-items: center;
   min-height: 44px;
 }
 
 .logo img {
-  width: min(16rem, 100%);
+  width: min(22rem, 100%);
   height: auto;
   display: block;
 }
@@ -336,6 +338,6 @@ img {
   }
 
   .logo img {
-    width: 21rem;
+    width: 28rem;
   }
 }
