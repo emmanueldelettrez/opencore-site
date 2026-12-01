@@ -39,7 +39,7 @@
 
 ## Fonction 1 — Socle + Accueil
 
-### Tâche 1.1 : projet, outillage, logo
+### Task 1.1 — projet, outillage, logo
 
 **Files :**
 - Create : `package.json`, `astro.config.mjs`, `vitest.config.ts`, `tsconfig.json`, `.gitignore`, `src/assets/logo/` (svg du logo)
@@ -54,7 +54,7 @@
 - [ ] **Step 4 : logo.** Télécharger depuis Google Drive (connecteur) `OPEN CORE LOGO.svg` (id `1n0zNfPtdjIczonrLHyzAeei_4H-j5FaI`) et la version typo `OPEN CORE LOGO copy.svg` (id `1cDVKjVqg7bZVqbZM2668i2UZ_cjU3Z4C`) vers `src/assets/logo/`. Les ouvrir, noter les gris exacts utilisés : ils deviennent les couleurs de la charte (tâche 1.3).
 - [ ] **Step 5 : commit** `chore: socle Astro + outillage de test`.
 
-### Tâche 1.2 : contenu séparé et validé
+### Task 1.2 — contenu séparé et validé
 
 **Files :**
 - Create : `src/content/schemas.ts`, `src/lib/contenu.ts`, `src/lib/lien.ts`, `src/lib/references.ts`, `src/content/{commun,contact,coordonnees,accueil,accompagnement,parcours}.yml`
@@ -90,7 +90,7 @@
 - [ ] **Step 4 :** `npx vitest run tests/unite` → PASS.
 - [ ] **Step 5 : commit** `feat: contenu séparé et validé`.
 
-### Tâche 1.3 : charte, gabarit et page d'Accueil
+### Task 1.3 — charte, gabarit et page d'Accueil
 
 **Files :**
 - Create : `src/styles/charte.css`, `src/layouts/Base.astro`, `src/components/{EnTete,PiedDePage,BlocContact,Hero,Constat,ApercuOffre,BandeauReferences,Icone}.astro`, `src/pages/index.astro`
@@ -116,7 +116,7 @@
 - [ ] **Step 5 :** `npm test` → PASS.
 - [ ] **Step 6 : commit** `feat: gabarit et page d'Accueil`.
 
-### Tâche 1.4 : captures et contrôle mobile (outil réutilisé à chaque fonction)
+### Task 1.4 — captures et contrôle mobile (outil réutilisé à chaque fonction)
 
 **Files :**
 - Create : `scripts/captures.mjs`
@@ -133,7 +133,7 @@
 
 ## Fonction 2 — Accompagnement
 
-### Tâche 2.1 : page Accompagnement
+### Task 2.1 — page Accompagnement
 
 **Files :** Create `src/pages/accompagnement/index.astro`, `src/components/{Temps,Axe,Realisation,Etapes,Financement}.astro` · Test `tests/composants/accompagnement.test.ts`, `tests/site/accompagnement.test.ts`
 
@@ -148,7 +148,7 @@
 
 ## Fonction 3 — Parcours
 
-### Tâche 3.1 : page Parcours
+### Task 3.1 — page Parcours
 
 **Files :** Create `src/pages/parcours/index.astro`, `src/components/{Experience,Partenaires}.astro` · Test `tests/composants/parcours.test.ts`, `tests/site/parcours.test.ts`
 
@@ -161,7 +161,7 @@
 
 ## Fonction 4 — Bloc contact + formulaire
 
-### Tâche 4.1 : formulaire et page merci
+### Task 4.1 — formulaire et page merci
 
 **Files :** Modify `src/components/BlocContact.astro`, `src/content/schemas.ts`, `src/content/contact.yml` · Create `src/content/merci.yml`, `src/pages/merci/index.astro` · Test `tests/composants/contact.test.ts`, `tests/site/contact.test.ts`
 
@@ -178,7 +178,7 @@
 
 ## Fonction 5 — Mentions légales + référencement
 
-### Tâche 5.1 : mentions légales
+### Task 5.1 — mentions légales
 
 **Files :** Create `src/content/mentions.yml`, `src/pages/mentions-legales/index.astro` · Modify `src/content/schemas.ts` · Test `tests/site/mentions.test.ts`
 
@@ -188,7 +188,7 @@
 - [ ] **Step 2 : test** : la page contient « 944 774 470 », « SASU », « Emmanuel Delettrez », « GitHub » ; le pied de page de chaque page a un lien vers `lien('/mentions-legales/')`.
 - [ ] **Step 3 :** FAIL → implémenter → PASS. Le texte des données dit : aucun cookie, aucun suivi, et les messages du formulaire sont envoyés par mail sans être stockés sur le site.
 
-### Tâche 5.2 : référencement
+### Task 5.2 — référencement
 
 **Files :** Modify `src/layouts/Base.astro`, `astro.config.mjs` · Create `public/robots.txt`, `src/components/DonneesStructurees.astro` · Test `tests/site/seo.test.ts`
 
@@ -199,7 +199,7 @@
 
 ## Fonction 6 — Mise en ligne de test
 
-### Tâche 6.1 : déploiement GitHub Pages
+### Task 6.1 — déploiement GitHub Pages
 
 **Files :** Create `.github/workflows/deployer.yml` · Test `tests/site/base.test.ts`
 
@@ -212,7 +212,7 @@
 
 ## Fonction 7 — Admin Pages CMS
 
-### Tâche 7.1 : configuration de l'admin
+### Task 7.1 — configuration de l'admin
 
 **Files :** Create `.pages.yml` · Test `tests/unite/admin.test.ts`
 
@@ -224,7 +224,7 @@
 
 ## Fonction 8 — Bascule opencore.fr
 
-### Tâche 8.1 : sauvegardes puis bascule
+### Task 8.1 — sauvegardes puis bascule
 
 - [ ] **Step 1 : sauvegarde Wix** : captures pleine page de chaque page de `opencorefr.wixsite.com/website` + textes dans `docs/sauvegardes/wix/`.
 - [ ] **Step 2 : sauvegarde DNS IONOS** : Emmanuel exporte ou capture la zone DNS complète d'opencore.fr ; la capture va dans `docs/sauvegardes/` (sans identifiant client).
@@ -237,7 +237,7 @@
 
 ## Fonction 9 — Photos (dès qu'elles sont fournies)
 
-### Tâche 9.1 : photos optimisées
+### Task 9.1 — photos optimisées
 
 **Files :** Create `src/lib/photos.ts`, `src/components/Photo.astro` · Modify `Hero.astro`, `src/pages/parcours/index.astro` · Test `tests/composants/photo.test.ts`
 

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-*/
+.astro/
+captures/
+.superpowers/
+.DS_Store
