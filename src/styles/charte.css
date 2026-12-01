@@ -266,6 +266,121 @@ img {
   font-weight: 700;
 }
 
+/* ---------- Accompagnement ---------- */
+.section-intro {
+  font-size: 1.2rem;
+  color: var(--texte-doux);
+  max-width: var(--largeur-texte);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bloc {
+  background: var(--fond);
+  border: 1px solid var(--gris-pale);
+  border-radius: var(--rayon);
+  padding: 1.25rem;
+}
+
+.bloc p {
+  margin: 0;
+  color: var(--texte-doux);
+}
+
+.axe-icone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 0.75rem;
+  border-radius: 50%;
+  background: var(--gris-pale);
+  color: var(--texte);
+}
+
+.axe-icone .icone {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.offre {
+  border-top: 4px solid var(--action);
+}
+
+.note {
+  margin: 1.25rem 0 0;
+  font-weight: 600;
+}
+
+.etapes {
+  counter-reset: etape;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.etapes li {
+  counter-increment: etape;
+  position: relative;
+  padding: 0 0 1.5rem 3.5rem;
+  min-height: 2.5rem;
+}
+
+.etapes li::before {
+  content: counter(etape);
+  position: absolute;
+  left: 0;
+  top: -0.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--gris-logo);
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.etapes h3 {
+  margin-bottom: 0.25rem;
+}
+
+.etapes p {
+  margin: 0;
+  color: var(--texte-doux);
+}
+
+.citation {
+  margin: 1.5rem 0 0;
+  padding: 0 0 0 1.25rem;
+  border-left: 4px solid var(--action);
+  max-width: var(--largeur-texte);
+}
+
+.citation p {
+  margin: 0;
+  font-size: clamp(1.25rem, 3.5vw, 1.6rem);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.bloc .piste-public {
+  margin-bottom: 0.5rem;
+  color: var(--texte);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 /* ---------- Bloc contact ---------- */
 .contact {
   background: var(--fond-sombre);

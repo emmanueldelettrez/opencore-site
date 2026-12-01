@@ -1,0 +1,25 @@
+---
+import type { Accompagnement } from '../content/schemas';
+
+interface Props {
+  etapes: Accompagnement['etapes'];
+}
+
+const { etapes } = Astro.props;
+---
+
+<section class="section">
+  <div class="conteneur etroit">
+    <h2>{etapes.titre}</h2>
+    <ol class="etapes">
+      {
+        etapes.liste.map((e) => (
+          <li>
+            <h3>{e.titre}</h3>
+            <p>{e.texte}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
