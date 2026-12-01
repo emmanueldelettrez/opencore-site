@@ -1,0 +1,18 @@
+---
+import type { Accueil } from '../content/schemas';
+
+interface Props {
+  accueil: Accueil;
+  boutonRdv: string;
+}
+
+const { accueil, boutonRdv } = Astro.props;
+---
+
+<section class="hero">
+  <div class="conteneur">
+    <h1>{accueil.accroche}</h1>
+    <p class="hero-sous-titre">{accueil.sous_titre}</p>
+    <a class="bouton-action" href="#contact">{boutonRdv}</a>
+  </div>
+</section>

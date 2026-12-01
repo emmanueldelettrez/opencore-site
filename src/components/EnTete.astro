@@ -1,0 +1,41 @@
+---
+import logo from '../assets/logo/logo-opencore.svg';
+import type { Commun } from '../content/schemas';
+import { lien } from '../lib/lien';
+
+type Page = 'accueil' | 'accompagnement' | 'parcours' | null;
+
+interface Props {
+  commun: Commun;
+  nomSite: string;
+  pageActive: Page;
+}
+
+const { commun, nomSite, pageActive } = Astro.props;
+const entrees = [
+  { cle: 'accueil', href: lien('/'), texte: commun.menu.accueil },
+  { cle: 'accompagnement', href: lien('/accompagnement/'), texte: commun.menu.accompagnement },
+  { cle: 'parcours', href: lien('/parcours/'), texte: commun.menu.parcours },
+] as const;
+---
+
+<header class="en-tete">
+  <div class="conteneur en-tete-interne">
+    <a class="logo" href={lien('/')}>
+      <img src={logo.src} width="1024" height="170" alt={nomSite} />
+    </a>
+    <nav aria-label={nomSite}>
+      <ul class="menu">
+        {
+          entrees.map((e) => (
+            <li>
+              <a href={e.href} aria-current={pageActive === e.cle ? 'page' : undefined}>
+                {e.texte}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

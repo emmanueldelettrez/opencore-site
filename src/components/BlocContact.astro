@@ -1,0 +1,32 @@
+---
+import type { Contact, Coordonnees } from '../content/schemas';
+import { lienTel } from '../lib/lien';
+
+interface Props {
+  contact: Contact;
+  coordonnees: Coordonnees;
+}
+
+const { contact, coordonnees } = Astro.props;
+---
+
+<section class="section contact" id="contact">
+  <div class="conteneur etroit">
+    <h2>{contact.titre}</h2>
+    <p class="contact-intro">{contact.intro}</p>
+    <dl class="contact-coordonnees">
+      <div>
+        <dt>{contact.libelle_telephone}</dt>
+        <dd><a class="contact-tel" href={lienTel(coordonnees.telephone)}>{coordonnees.telephone}</a></dd>
+      </div>
+      <div>
+        <dt>{contact.libelle_mail}</dt>
+        <dd><a href={`mailto:${coordonnees.mail}`}>{coordonnees.mail}</a></dd>
+      </div>
+      <div>
+        <dt>{contact.libelle_zone}</dt>
+        <dd>{coordonnees.zone} — {coordonnees.zone_au_dela}</dd>
+      </div>
+    </dl>
+  </div>
+</section>

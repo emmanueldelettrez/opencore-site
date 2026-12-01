@@ -1,0 +1,42 @@
+---
+import { getImage } from 'astro:assets';
+import embleme from '../assets/logo/embleme-oc2.png';
+import BlocContact from '../components/BlocContact.astro';
+import EnTete from '../components/EnTete.astro';
+import PiedDePage from '../components/PiedDePage.astro';
+import { chargerContenu } from '../lib/contenu';
+import '../styles/charte.css';
+
+interface Props {
+  titre: string;
+  description: string;
+  pageActive: 'accueil' | 'accompagnement' | 'parcours' | null;
+}
+
+const { titre, description, pageActive } = Astro.props;
+const commun = chargerContenu('commun');
+const coordonnees = chargerContenu('coordonnees');
+const contact = chargerContenu('contact');
+const favicon = await getImage({ src: embleme, width: 64, height: 64, format: 'png' });
+const iconeApple = await getImage({ src: embleme, width: 180, height: 180, format: 'png' });
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titre}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/png" href={favicon.src} />
+    <link rel="apple-touch-icon" href={iconeApple.src} />
+  </head>
+  <body>
+    <EnTete commun={commun} nomSite={coordonnees.nom} pageActive={pageActive} />
+    <main>
+      <slot />
+    </main>
+    <BlocContact contact={contact} coordonnees={coordonnees} />
+    <PiedDePage commun={commun} coordonnees={coordonnees} />
+  </body>
+</html>

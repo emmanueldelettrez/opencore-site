@@ -1,0 +1,30 @@
+---
+import ApercuOffre from '../components/ApercuOffre.astro';
+import BandeauReferences from '../components/BandeauReferences.astro';
+import Constat from '../components/Constat.astro';
+import Hero from '../components/Hero.astro';
+import Base from '../layouts/Base.astro';
+import { chargerContenu } from '../lib/contenu';
+import { referencesMisesEnAvant } from '../lib/references';
+
+const accueil = chargerContenu('accueil');
+const commun = chargerContenu('commun');
+const accompagnement = chargerContenu('accompagnement');
+const parcours = chargerContenu('parcours');
+---
+
+<Base titre={accueil.seo.titre} description={accueil.seo.description} pageActive="accueil">
+  <Hero accueil={accueil} boutonRdv={commun.bouton_rdv} />
+  <Constat titre={accueil.constat.titre} texte={accueil.constat.texte} />
+  <ApercuOffre
+    titre={accueil.apercu.titre}
+    lienTexte={accueil.apercu.lien_texte}
+    temps={accompagnement.temps}
+    realisation={accompagnement.realisation}
+  />
+  <BandeauReferences
+    noms={referencesMisesEnAvant(parcours)}
+    titre={accueil.references.titre}
+    lienTexte={accueil.references.lien_texte}
+  />
+</Base>

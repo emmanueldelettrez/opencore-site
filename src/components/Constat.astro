@@ -1,0 +1,15 @@
+---
+interface Props {
+  titre: string;
+  texte: string;
+}
+
+const { titre, texte } = Astro.props;
+---
+
+<section class="section constat">
+  <div class="conteneur etroit">
+    <h2 class="sur-titre">{titre}</h2>
+    <p class="constat-texte">{texte}</p>
+  </div>
+</section>
