@@ -8,7 +8,7 @@
  *
  * Usage : npm run build && npm run captures
  */
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
@@ -76,6 +76,8 @@ try {
   await navigateur.close();
 } finally {
   serveur.kill();
+  // Astro 7 garde l'aperçu en arrière-plan : on l'arrête explicitement.
+  spawnSync('npx', ['astro', 'preview', 'stop'], { stdio: 'ignore' });
 }
 
 process.exit(echecs > 0 ? 1 : 0);

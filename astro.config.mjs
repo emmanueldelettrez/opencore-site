@@ -1,4 +1,5 @@
 // @ts-check
+import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 // SITE_BASE : '/opencore-site' pendant la phase de test sur GitHub Pages,
@@ -8,4 +9,6 @@ export default defineConfig({
   base: process.env.SITE_BASE ?? '/',
   trailingSlash: 'always',
   output: 'static',
+  // La page « merci » n'a rien à faire dans Google.
+  integrations: [sitemap({ filter: (page) => !page.includes('/merci/') })],
 });

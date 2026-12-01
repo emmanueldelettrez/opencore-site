@@ -5,6 +5,7 @@ import BlocContact from '../components/BlocContact.astro';
 import EnTete from '../components/EnTete.astro';
 import PiedDePage from '../components/PiedDePage.astro';
 import { chargerContenu } from '../lib/contenu';
+import { urlImagePartage } from '../lib/image-partage';
 import { lien } from '../lib/lien';
 import '../styles/charte.css';
 
@@ -12,15 +13,19 @@ interface Props {
   titre: string;
   description: string;
   pageActive: 'accueil' | 'accompagnement' | 'parcours' | null;
+  /** false : la page est exclue de Google (ex. page merci). */
+  indexer?: boolean;
 }
 
-const { titre, description, pageActive } = Astro.props;
+const { titre, description, pageActive, indexer = true } = Astro.props;
 const commun = chargerContenu('commun');
 const coordonnees = chargerContenu('coordonnees');
 const contact = chargerContenu('contact');
 const favicon = await getImage({ src: embleme, width: 64, height: 64, format: 'png' });
 const iconeApple = await getImage({ src: embleme, width: 180, height: 180, format: 'png' });
 const urlMerci = new URL(lien('/merci/'), Astro.site).href;
+const imagePartage = await urlImagePartage(Astro.site);
+const canonique = new URL(Astro.url.pathname, Astro.site).href;
 ---
 
 <!doctype html>
@@ -30,8 +35,19 @@ const urlMerci = new URL(lien('/merci/'), Astro.site).href;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{titre}</title>
     <meta name="description" content={description} />
+    {!indexer && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonique} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content={coordonnees.nom} />
+    <meta property="og:url" content={canonique} />
+    <meta property="og:title" content={titre} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={imagePartage} />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/png" href={favicon.src} />
     <link rel="apple-touch-icon" href={iconeApple.src} />
+    <slot name="tete" />
   </head>
   <body>
     <EnTete commun={commun} nomSite={coordonnees.nom} pageActive={pageActive} />
