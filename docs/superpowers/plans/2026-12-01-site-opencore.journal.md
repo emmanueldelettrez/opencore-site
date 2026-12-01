@@ -64,3 +64,7 @@ Task 6.1: Ruling: SITE_URL ajouté (config `site`) en plus de SITE_BASE — sans
 Task 6.1: Ruling: le test de base retire BASE_URL/MODE/DEV/PROD/SSR de l'environnement de la fabrication qu'il lance — Vitest les injecte et une variable BASE_URL héritée écrase la base (vérifié par sonde) ; la mise en ligne n'est pas concernée — aucun
 Task 6.1: test « liens sous /opencore-site/ » vérifié par mutation (lien du pied écrit en dur → échec), puis restauré
 Task 6.1: Ruling: versions des actions — checkout@v5, setup-node@v5, upload-pages-artifact@v4, deploy-pages@v4 (pages officielles non lisibles d'ici ; v4/v5 confirmés par recherche) — si une version n'existe pas, le premier déploiement échoue sans rien casser
+Final review: self-review (pas de sous-agent : règles de la session) sur src/, tests/, scripts/, config, workflow — Review Focus 1 à 5 couverts par des tests (champs vides, bandeau vide, 320 px, formulaire required + piège, base /opencore-site/) ; aucun point Critique ou Important
+Final: minor (deferred): pas de page 404 propre au site — une adresse erronée affiche la 404 générique de GitHub
+Final: minor (deferred): le mail reçu via Web3Forms n'a pas d'adresse de réponse (pas de champ « email » dédié : « Téléphone ou mail » est un champ libre) — il faut copier le contact à la main
+Final: minor (deferred): champ « Téléphone ou mail » en autocomplete="tel" — le navigateur propose surtout le téléphone
