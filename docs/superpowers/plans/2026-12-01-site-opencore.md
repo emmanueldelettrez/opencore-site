@@ -139,12 +139,12 @@
 
 **Interfaces :** Consumes `chargerContenu('accompagnement')`, `Icone`, `Base`.
 
-- [ ] **Step 1 : tests.**
+- [x] **Step 1 : tests.**
   - Composant `Axe` → affiche `titre`, `resultat` et le SVG de l'`icone`.
   - Site : `dist/accompagnement/index.html` contient les 8 titres d'axes de SPEC.md §3.2, la citation « Notre accompagnement ne doit rien coûter à votre structure : on cherche ensemble qui le finance. », « Dispositifs publics (ex. DLA) », et aucun caractère `€`.
-- [ ] **Step 2 :** `npm test` → FAIL. **Step 3 :** implémenter (ordre de la page : intro, Temps 1, Temps 2, Réalisation, Comment ça marche, Qui finance). **Step 4 :** `npm test` → PASS.
-- [ ] **Step 5 :** `npm run captures` → code 0 ; envoyer les captures ; validation.
-- [ ] **Step 6 : commit + push** `feat: page Accompagnement`. **Fin de session.**
+- [x] **Step 2 :** `npm test` → FAIL. **Step 3 :** implémenter (ordre de la page : intro, Temps 1, Temps 2, Réalisation, Comment ça marche, Qui finance). **Step 4 :** `npm test` → PASS.
+- [x] **Step 5 :** `npm run captures` → code 0 ; envoyer les captures ; validation.
+- [x] **Step 6 : commit + push** `feat: page Accompagnement`. **Fin de session.**
 
 ## Fonction 3 — Parcours
 

@@ -28,3 +28,5 @@ Fonction 1: validée par Emmanuel (« go ») — fin de session selon SPEC (une 
 Task 2.1: Ruling: bouton de rendez-vous ajouté en tête de la page Accompagnement (titre + intro + bouton, mêmes styles que l'Accueil) — la page est longue sur téléphone, le bloc contact est tout en bas ; la spec fait mener ce bouton au bloc contact de la page — un bouton à retirer
 Task 2.1: Ruling: tests ajoutés au plan — ordre des sections (h2), titre/intro/bouton, menu actif, rendu de Temps/Realisation/Etapes/Financement — vérifient l'ordre demandé à l'étape 3 — aucun
 Task 2.1: Ruling: fonds alternés (Temps 1, Réalisation, Qui finance sur fond teinté), icônes gris anthracite dans un rond gris pâle, cuivre réservé au bouton, au liseré des offres Réalisation et à la citation — choix esthétique soumis sur captures — une couleur à changer
+Task 2.1: complete (commits 296c4d8..df5a0b0, tests: npm test →    Duration  1.10s (transform 51%, import 39%, tests 8%, worker 2%))
+Fonction 2: validée par Emmanuel (« go ») — fin de session selon SPEC (une fonction par session) ; cases de la tâche 2.1 cochées dans le plan
