@@ -68,3 +68,4 @@ Final review: self-review (pas de sous-agent : règles de la session) sur src/, 
 Final: minor (deferred): pas de page 404 propre au site — une adresse erronée affiche la 404 générique de GitHub
 Final: minor (deferred): le mail reçu via Web3Forms n'a pas d'adresse de réponse (pas de champ « email » dédié : « Téléphone ou mail » est un champ libre) — il faut copier le contact à la main
 Final: minor (deferred): champ « Téléphone ou mail » en autocomplete="tel" — le navigateur propose surtout le téléphone
+Task 6.1: Ruling: SITE_URL/SITE_BASE écrits dans le workflow au lieu de variables de dépôt — les réglages du dépôt ne sont pas modifiables depuis cette session ; évite 2 manipulations à Emmanuel — à la bascule (fonction 8), supprimer 2 lignes du workflow

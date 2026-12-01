@@ -33,10 +33,10 @@ jobs:
       - name: Fabrication pour la mise en ligne
         run: npx astro build
         env:
-          # Variables du dépôt (Settings → Secrets and variables → Actions → Variables).
-          # Vides : site servi sur https://opencore.fr à la racine.
-          SITE_URL: ${{ vars.SITE_URL }}
-          SITE_BASE: ${{ vars.SITE_BASE }}
+          # Phase de test : adresse GitHub Pages. À la bascule sur opencore.fr
+          # (fonction 8), supprimer ces deux lignes.
+          SITE_URL: https://emmanueldelettrez.github.io
+          SITE_BASE: /opencore-site
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
