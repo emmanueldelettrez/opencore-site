@@ -1,0 +1,10 @@
+---
+import { donneesStructurees } from '../lib/donnees-structurees';
+
+type Props = Parameters<typeof donneesStructurees>[0];
+
+// « < » échappé : le JSON ne peut pas refermer la balise script.
+const json = JSON.stringify(donneesStructurees(Astro.props)).replace(/</g, '\\u003c');
+---
+
+<script type="application/ld+json" set:html={json} is:inline />

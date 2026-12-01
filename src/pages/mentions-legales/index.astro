@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import { chargerContenu } from '../../lib/contenu';
+import { lienTel } from '../../lib/lien';
+
+const mentions = chargerContenu('mentions');
+const c = chargerContenu('coordonnees');
+const l = mentions.libelles;
+---
+
+<Base titre={mentions.seo.titre} description={mentions.seo.description} pageActive={null}>
+  <section class="section">
+    <div class="conteneur etroit mentions">
+      <h1>{mentions.titre}</h1>
+
+      <h2>{l.editeur}</h2>
+      <p>{c.nom}, {c.forme}<br />{c.adresse}</p>
+      <dl>
+        <dt>{l.rcs}</dt>
+        <dd>{c.greffe} {c.siren}</dd>
+        <dt>{l.capital}</dt>
+        <dd>{c.capital}</dd>
+        <dt>{l.telephone}</dt>
+        <dd><a href={lienTel(c.telephone)}>{c.telephone}</a></dd>
+        <dt>{l.mail}</dt>
+        <dd><a href={`mailto:${c.mail}`}>{c.mail}</a></dd>
+        <dt>{l.directeur}</dt>
+        <dd>{c.directeur_publication}</dd>
+      </dl>
+
+      <h2>{l.hebergeur}</h2>
+      <p>{mentions.hebergeur.nom}<br />{mentions.hebergeur.adresse}</p>
+
+      <h2>{l.donnees}</h2>
+      <p>{mentions.texte_donnees}</p>
+      <p>{l.droits} <a href={`mailto:${c.mail}`}>{c.mail}</a></p>
+    </div>
+  </section>
+</Base>

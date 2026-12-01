@@ -1,0 +1,27 @@
+---
+import type { Accompagnement } from '../content/schemas';
+
+interface Props {
+  realisation: Accompagnement['realisation'];
+}
+
+const { realisation } = Astro.props;
+---
+
+<section class="section section-alt">
+  <div class="conteneur">
+    <h2>{realisation.titre}</h2>
+    <p class="section-intro">{realisation.intro}</p>
+    <ul class="grille">
+      {
+        realisation.offres.map((o) => (
+          <li class="bloc offre">
+            <h3>{o.titre}</h3>
+            <p>{o.texte}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="note">{realisation.financement}</p>
+  </div>
+</section>

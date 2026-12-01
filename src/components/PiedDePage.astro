@@ -1,0 +1,18 @@
+---
+import type { Commun, Coordonnees } from '../content/schemas';
+import { lien } from '../lib/lien';
+
+interface Props {
+  commun: Commun;
+  coordonnees: Coordonnees;
+}
+
+const { commun, coordonnees } = Astro.props;
+---
+
+<footer class="pied">
+  <div class="conteneur pied-interne">
+    <p>{coordonnees.nom} · {coordonnees.forme} · {coordonnees.adresse}</p>
+    <p><a href={lien('/mentions-legales/')}>{commun.pied.mentions}</a></p>
+  </div>
+</footer>

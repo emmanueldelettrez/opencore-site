@@ -1,0 +1,71 @@
+---
+import type { Contact, Coordonnees } from '../content/schemas';
+import { lienTel } from '../lib/lien';
+
+interface Props {
+  contact: Contact;
+  coordonnees: Coordonnees;
+  /** Adresse complète de la page merci, où Web3Forms renvoie après l'envoi. */
+  urlMerci: string;
+}
+
+const { contact, coordonnees, urlMerci } = Astro.props;
+const f = contact.formulaire;
+---
+
+<section class="section contact" id="contact">
+  <div class="conteneur contact-grille">
+    <div class="contact-infos">
+      <h2>{contact.titre}</h2>
+      <p class="contact-intro">{contact.intro}</p>
+      <dl class="contact-coordonnees">
+        <div>
+          <dt>{contact.libelle_telephone}</dt>
+          <dd><a class="contact-tel" href={lienTel(coordonnees.telephone)}>{coordonnees.telephone}</a></dd>
+        </div>
+        <div>
+          <dt>{contact.libelle_mail}</dt>
+          <dd><a href={`mailto:${coordonnees.mail}`}>{coordonnees.mail}</a></dd>
+        </div>
+        <div>
+          <dt>{contact.libelle_zone}</dt>
+          <dd>{coordonnees.zone} — {coordonnees.zone_au_dela}</dd>
+        </div>
+      </dl>
+    </div>
+
+    <form class="formulaire" method="post" action="https://api.web3forms.com/submit">
+      <input type="hidden" name="access_key" value={f.cle_acces} />
+      <input type="hidden" name="subject" value={f.sujet} />
+      <input type="hidden" name="from_name" value={coordonnees.nom} />
+      <input type="hidden" name="redirect" value={urlMerci} />
+      <div class="piege" aria-hidden="true">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <label for="f-nom">{f.libelles.nom}</label>
+      <input id="f-nom" name="nom" type="text" autocomplete="name" required />
+
+      <label for="f-structure">{f.libelles.structure}</label>
+      <input id="f-structure" name="structure" type="text" autocomplete="organization" required />
+
+      <label for="f-type">{f.libelles.type}</label>
+      <select id="f-type" name="type" required>
+        <option value="" selected disabled>{f.type_invite}</option>
+        {f.types.map((t) => <option value={t}>{t}</option>)}
+      </select>
+
+      <label for="f-commune">{f.libelles.commune}</label>
+      <input id="f-commune" name="commune" type="text" autocomplete="address-level2" required />
+
+      <label for="f-joignable">{f.libelles.joignable}</label>
+      <input id="f-joignable" name="joignable" type="text" autocomplete="tel" required />
+
+      <label for="f-message">{f.libelles.message}</label>
+      <textarea id="f-message" name="message" rows="5" required></textarea>
+
+      <button class="bouton-action" type="submit">{f.bouton}</button>
+      <p class="formulaire-note">{f.note_confidentialite}</p>
+    </form>
+  </div>
+</section>

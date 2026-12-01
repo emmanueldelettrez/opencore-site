@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import { chargerContenu } from '../../lib/contenu';
+import { lien } from '../../lib/lien';
+
+const merci = chargerContenu('merci');
+---
+
+<Base titre={merci.seo.titre} description={merci.seo.description} pageActive={null} indexer={false}>
+  <section class="hero">
+    <div class="conteneur">
+      <h1>{merci.titre}</h1>
+      <p class="hero-sous-titre">{merci.texte}</p>
+      <a class="lien-fleche" href={lien('/')}>{merci.lien_retour}</a>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,17 @@
+---
+interface Props {
+  /** Adresse du profil ; lien absent si le champ est vide. */
+  url?: string;
+  texte: string;
+}
+
+const { url, texte } = Astro.props;
+---
+
+{
+  url && (
+    <a class="lien-fleche" href={url} rel="noopener">
+      {texte}
+    </a>
+  )
+}

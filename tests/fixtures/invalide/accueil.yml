@@ -1,0 +1,13 @@
+seo:
+  titre: Titre
+  description: Description
+accroche: ""
+constat:
+  titre: Constat
+  texte: Texte
+apercu:
+  titre: Aperçu
+  lien_texte: En savoir plus
+references:
+  titre: Références
+  lien_texte: Voir le parcours

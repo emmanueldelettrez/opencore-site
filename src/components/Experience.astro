@@ -1,0 +1,24 @@
+---
+import type { Parcours } from '../content/schemas';
+
+interface Props {
+  experience: Parcours['experiences'][number];
+}
+
+const { titre, fonction, periode, lien, references } = Astro.props.experience;
+---
+
+<li class="experience">
+  <p class="experience-periode">{periode}</p>
+  <h2 class="experience-titre">{lien ? <a href={lien} rel="noopener">{titre}</a> : titre}</h2>
+  {fonction && <p class="experience-fonction">{fonction}</p>}
+  {
+    references.length > 0 && (
+      <ul class="experience-references">
+        {references.map((r) => (
+          <li>{r.nom}</li>
+        ))}
+      </ul>
+    )
+  }
+</li>

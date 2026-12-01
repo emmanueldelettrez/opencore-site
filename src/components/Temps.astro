@@ -1,0 +1,22 @@
+---
+import type { Accompagnement } from '../content/schemas';
+import Axe from './Axe.astro';
+
+interface Props {
+  temps: Accompagnement['temps'][number];
+  /** Fond légèrement teinté, pour alterner les sections. */
+  alt?: boolean;
+}
+
+const { temps, alt = false } = Astro.props;
+---
+
+<section class:list={['section', { 'section-alt': alt }]}>
+  <div class="conteneur">
+    <h2>{temps.titre}</h2>
+    <p class="section-intro">{temps.intro}</p>
+    <ul class="grille">
+      {temps.axes.map((a) => <Axe titre={a.titre} resultat={a.resultat} icone={a.icone} />)}
+    </ul>
+  </div>
+</section>

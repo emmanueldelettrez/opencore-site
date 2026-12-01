@@ -1,0 +1,35 @@
+---
+import { lien } from '../lib/lien';
+
+interface Bloc {
+  titre: string;
+  intro: string;
+}
+
+interface Props {
+  titre: string;
+  lienTexte: string;
+  temps: Bloc[];
+  realisation: Bloc;
+}
+
+const { titre, lienTexte, temps, realisation } = Astro.props;
+const blocs = [...temps, realisation];
+---
+
+<section class="section section-alt apercu">
+  <div class="conteneur">
+    <h2>{titre}</h2>
+    <ul class="cartes">
+      {
+        blocs.map((b) => (
+          <li class="carte">
+            <h3>{b.titre}</h3>
+            <p>{b.intro}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <a class="lien-fleche" href={lien('/accompagnement/')}>{lienTexte}</a>
+  </div>
+</section>

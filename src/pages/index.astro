@@ -1,0 +1,40 @@
+---
+import ApercuOffre from '../components/ApercuOffre.astro';
+import BandeauReferences from '../components/BandeauReferences.astro';
+import Constat from '../components/Constat.astro';
+import DonneesStructurees from '../components/DonneesStructurees.astro';
+import Hero from '../components/Hero.astro';
+import Base from '../layouts/Base.astro';
+import { chargerContenu } from '../lib/contenu';
+import { urlImagePartage } from '../lib/image-partage';
+import { referencesMisesEnAvant } from '../lib/references';
+
+const accueil = chargerContenu('accueil');
+const commun = chargerContenu('commun');
+const accompagnement = chargerContenu('accompagnement');
+const parcours = chargerContenu('parcours');
+const coordonnees = chargerContenu('coordonnees');
+---
+
+<Base titre={accueil.seo.titre} description={accueil.seo.description} pageActive="accueil">
+  <DonneesStructurees
+    slot="tete"
+    coordonnees={coordonnees}
+    description={accueil.seo.description}
+    urlSite={new URL(import.meta.env.BASE_URL, Astro.site).href}
+    urlImage={await urlImagePartage(Astro.site)}
+  />
+  <Hero accueil={accueil} boutonRdv={commun.bouton_rdv} />
+  <Constat titre={accueil.constat.titre} texte={accueil.constat.texte} />
+  <ApercuOffre
+    titre={accueil.apercu.titre}
+    lienTexte={accueil.apercu.lien_texte}
+    temps={accompagnement.temps}
+    realisation={accompagnement.realisation}
+  />
+  <BandeauReferences
+    noms={referencesMisesEnAvant(parcours)}
+    titre={accueil.references.titre}
+    lienTexte={accueil.references.lien_texte}
+  />
+</Base>

@@ -1,0 +1,29 @@
+---
+import type { Accompagnement } from '../content/schemas';
+
+interface Props {
+  financement: Accompagnement['financement'];
+}
+
+const { financement } = Astro.props;
+---
+
+<section class="section section-alt">
+  <div class="conteneur">
+    <h2>{financement.titre}</h2>
+    <blockquote class="citation">
+      <p>{financement.citation}</p>
+    </blockquote>
+    <ul class="grille">
+      {
+        financement.pistes.map((p) => (
+          <li class="bloc piste">
+            <h3>{p.nom}</h3>
+            <p class="piste-public">{p.pour_qui}</p>
+            <p>{p.explication}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+---
+import type { NomIcone } from '../content/schemas';
+import Icone from './Icone.astro';
+
+interface Props {
+  titre: string;
+  resultat: string;
+  icone: NomIcone;
+}
+
+const { titre, resultat, icone } = Astro.props;
+---
+
+<li class="bloc axe">
+  <span class="axe-icone"><Icone nom={icone} /></span>
+  <h3>{titre}</h3>
+  <p>{resultat}</p>
+</li>

@@ -1,0 +1,25 @@
+---
+import { lien } from '../lib/lien';
+
+interface Props {
+  noms: string[];
+  titre: string;
+  lienTexte: string;
+}
+
+const { noms, titre, lienTexte } = Astro.props;
+---
+
+{
+  noms.length > 0 && (
+    <section class="section references">
+      <div class="conteneur">
+        <h2 class="sur-titre">{titre}</h2>
+        <ul class="liste-references">
+          {noms.map((nom) => <li>{nom}</li>)}
+        </ul>
+        <a class="lien-fleche" href={lien('/parcours/')}>{lienTexte}</a>
+      </div>
+    </section>
+  )
+}
