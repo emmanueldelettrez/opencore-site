@@ -13,7 +13,7 @@
   --texte-doux: #4a4a4a;
   --action: #a6461a;
   --action-survol: #8a3912;
-  --largeur: 68rem;
+  --largeur: 80rem;
   --largeur-texte: 40rem;
   --marge: 1rem;
   --rayon: 0.5rem;
@@ -329,6 +329,10 @@ img {
 }
 
 @media (min-width: 48rem) {
+  :root {
+    --marge: 2rem;
+  }
+
   .section {
     padding: 4.5rem 0;
   }
@@ -337,11 +341,13 @@ img {
     padding: 5rem 0 4.5rem;
   }
 
+  /* Sur ordinateur, le logo occupe toute la largeur ; le menu passe dessous. */
   .logo {
-    max-width: 38rem;
+    flex: 1 1 100%;
+    max-width: none;
   }
 
   .logo img {
-    width: 38rem;
+    width: min(76rem, 100%);
   }
 }
