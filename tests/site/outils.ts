@@ -4,10 +4,10 @@ import { parse, type HTMLElement } from 'node-html-parser';
 
 export const DIST = 'dist';
 
-/** Toutes les pages HTML fabriquées, chemin relatif à dist/. */
+/** Toutes les pages du site fabriqué (…/index.html), chemin relatif à dist/. Le fichier de validation Google n'en est pas une. */
 export function pagesFabriquees(dossier = DIST): string[] {
   return readdirSync(dossier, { recursive: true, encoding: 'utf8' })
-    .filter((f) => f.endsWith('.html'))
+    .filter((f) => f.endsWith('index.html'))
     .map((f) => f.split('\\').join('/'));
 }
 
