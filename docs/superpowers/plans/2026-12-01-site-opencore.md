@@ -152,12 +152,12 @@
 
 **Files :** Create `src/pages/parcours/index.astro`, `src/components/{Experience,Partenaires}.astro` · Test `tests/composants/parcours.test.ts`, `tests/site/parcours.test.ts`
 
-- [ ] **Step 1 : tests.**
+- [x] **Step 1 : tests.**
   - `Experience` sans `lien` → aucun `<a` ; avec `lien` → `<a href="<lien>" rel="noopener">`.
   - Site : `dist/parcours/index.html` contient « Richard Walter Productions », « Compagnie AlixM », et un lien vers `https://www.linkedin.com/in/emmanueldelettrez/`.
   - Si `coordonnees.linkedin` est absent, le lien LinkedIn n'est pas rendu (test de composant).
-- [ ] **Step 2 :** FAIL. **Step 3 :** implémenter (message en tête, expériences avec leurs références en texte, « Ils m'ont fait confiance », LinkedIn). **Step 4 :** PASS.
-- [ ] **Step 5 :** captures, validation. **Step 6 : commit + push** `feat: page Parcours`. **Fin de session.**
+- [x] **Step 2 :** FAIL. **Step 3 :** implémenter (message en tête, expériences avec leurs références en texte, « Ils m'ont fait confiance », LinkedIn). **Step 4 :** PASS.
+- [x] **Step 5 :** captures, validation. **Step 6 : commit + push** `feat: page Parcours`. **Fin de session.**
 
 ## Fonction 4 — Bloc contact + formulaire
 

@@ -35,3 +35,5 @@ Task 3.1: Ruling: composant IntroPage (titre + intro + bouton de rendez-vous) cr
 Task 3.1: Ruling: composant LienLinkedIn ajouté (non listé au plan) — le plan exige un test de composant pour « LinkedIn absent → pas de lien » — aucun
 Task 3.1: Ruling: chaque expérience a un titre h2 (pas de titre de section : aucun champ prévu, pas de texte en dur) ; références affichées en pastilles, toutes au même poids ; liens externes sans nouvel onglet (rel="noopener") — un style à changer
 Task 3.1: Ruling: tests ajoutés — partenaire avec/sans lien et période, expérience sans fonction ni référence (Review Focus 1), titre/message/bouton, toutes les références, menu actif — aucun
+Task 3.1: complete (commits 0ba77fd..92bb1c8, tests: npm test →              at least ~270ms faster with isolate: false — reuses workers across files instead of one per file)
+Fonction 3: validée par Emmanuel (« next ») ; cases de la tâche 3.1 cochées dans le plan
