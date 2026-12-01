@@ -44,3 +44,6 @@ Task 4.1: Ruling: redirect = adresse complète construite depuis `site` (https:/
 Task 4.1: Ruling: bloc contact sur 2 colonnes à partir de 64rem (coordonnées | formulaire), une colonne sur téléphone, coordonnées d'abord — aucun
 Task 4.1: Ruling: commit avec cle_acces vide — la fabrication refuse (message clair) tant que la vraie clé manque ; rien n'est en ligne — aucun
 Note: fonction 5 — page merci à exclure de Google (noindex)
+Task 4.1: clé Web3Forms créée par Emmanuel (compte emmanuel.delettrez@gmail.com, formulaire « Site OPEN CORE », site déclaré opencore.fr) et ajoutée à contact.yml — les messages arrivent sur le compte Gmail (là où contact@opencore.fr arrive déjà)
+Task 4.1: Ruling: étape 7 (envoi réel + champ piège) reportée au test en ligne de la fonction 6 (6.1 étape 5) — api.web3forms.com est bloqué depuis cette session et le site n'est pas encore en ligne ; à vérifier alors : envoi reçu, piège rempli → rien, retour vers /merci/ depuis github.io (site déclaré opencore.fr) — si Web3Forms refuse un autre domaine en gratuit : tester après la bascule (fonction 8)
+Task 4.1: complete (commits 6ed2355..fd53334, tests: npm test →              at least ~348ms faster with isolate: false — reuses workers across files instead of one per file)
