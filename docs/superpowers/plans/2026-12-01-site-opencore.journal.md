@@ -59,3 +59,4 @@ Task 5.2: Ruling: adresse canonique = https://opencore.fr + chemin de la page (b
 Task 5.2: Lighthouse mobile (12, Chromium local) : accueil, accompagnement, parcours, mentions → 100/100/100/100 ; poids des pages 25-35 Ko (HTML + CSS + logo + icône)
 Task 5.2: Ruling: scripts/captures.mjs arrête l'aperçu (astro preview stop) — Astro 7 garde l'aperçu en arrière-plan après kill — aucun
 Task 5.2: complete (commits bd1f57e..95503e8, tests: npm test →              at least ~395ms faster with isolate: false — reuses workers across files instead of one per file)
+Fonction 5: RCS et capital trouvés sur le Kbis (Drive, kbis_944774470.pdf, à jour au 20/10/2025) : 944 774 470 R.C.S. Limoges, capital social 1 000 € — ajoutés à coordonnees (greffe, capital) et aux mentions (ligne RCS remplace la ligne SIREN : zéro doublon). Ruling: le capital social (1 000 €) apparaît sur les mentions légales malgré « aucun montant » — obligation légale, pas un prix — aucun

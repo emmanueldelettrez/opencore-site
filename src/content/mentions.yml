@@ -4,7 +4,8 @@ seo:
 titre: Mentions légales
 libelles:
   editeur: Éditeur du site
-  siren: SIREN
+  rcs: RCS
+  capital: Capital social
   telephone: Téléphone
   mail: Mail
   directeur: Directeur de la publication

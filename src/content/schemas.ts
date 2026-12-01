@@ -46,6 +46,9 @@ export const schemas = {
     mail: texte,
     adresse: texte,
     siren: texte,
+    /** Ville du greffe (Kbis) : « RCS Limoges ». */
+    greffe: texte,
+    capital: texte,
     linkedin: facultatif,
     zone: texte,
     zone_au_dela: texte,
@@ -84,7 +87,8 @@ export const schemas = {
     titre: texte,
     libelles: z.object({
       editeur: texte,
-      siren: texte,
+      rcs: texte,
+      capital: texte,
       telephone: texte,
       mail: texte,
       directeur: texte,

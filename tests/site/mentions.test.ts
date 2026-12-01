@@ -9,7 +9,7 @@ describe('mentions légales', () => {
   const { doc } = lirePage('mentions-legales/index.html');
   const texte = doc.querySelector('main')?.text ?? '';
 
-  it.each(['944 774 470', 'SASU', 'Emmanuel Delettrez', 'GitHub', coordonnees.adresse])('affiche « %s »', (attendu) => {
+  it.each(['944 774 470', 'SASU', 'Emmanuel Delettrez', 'GitHub', coordonnees.adresse, 'Limoges 944 774 470', '1 000 €'])('affiche « %s »', (attendu) => {
     expect(texte).toContain(attendu);
   });
 

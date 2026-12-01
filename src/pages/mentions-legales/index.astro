@@ -16,8 +16,10 @@ const l = mentions.libelles;
       <h2>{l.editeur}</h2>
       <p>{c.nom}, {c.forme}<br />{c.adresse}</p>
       <dl>
-        <dt>{l.siren}</dt>
-        <dd>{c.siren}</dd>
+        <dt>{l.rcs}</dt>
+        <dd>{c.greffe} {c.siren}</dd>
+        <dt>{l.capital}</dt>
+        <dd>{c.capital}</dd>
         <dt>{l.telephone}</dt>
         <dd><a href={lienTel(c.telephone)}>{c.telephone}</a></dd>
         <dt>{l.mail}</dt>
