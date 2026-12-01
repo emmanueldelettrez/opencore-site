@@ -167,14 +167,14 @@
 
 **Interfaces :** `contact` gagne les champs `formulaire { cle_acces, libelles {nom, structure, type, commune, joignable, message}, types[], bouton, note_confidentialite }` ; nouveau schéma `merci {seo, titre, texte, lien_retour}`.
 
-- [ ] **Step 1 : vérification du service** (avant tout code). Lire les pages confidentialité et fonctionnement de Web3Forms et confirmer 4 points : aucun stockage des messages, aucun cookie sur notre site, envoi sans JS possible, redirection vers notre page merci disponible en gratuit. Si un point échoue, comparer au plus 2 alternatives sur ces mêmes 4 critères. Présenter le résultat à Emmanuel.
-- [ ] **Step 2 : Emmanuel** crée la clé d'accès avec l'adresse contact@opencore.fr. La clé est publique par conception (elle figure dans la page). Elle va dans `contact.yml` sous `formulaire.cle_acces`.
-- [ ] **Step 3 : tests.**
+- [x] **Step 1 : vérification du service** (avant tout code). Lire les pages confidentialité et fonctionnement de Web3Forms et confirmer 4 points : aucun stockage des messages, aucun cookie sur notre site, envoi sans JS possible, redirection vers notre page merci disponible en gratuit. Si un point échoue, comparer au plus 2 alternatives sur ces mêmes 4 critères. Présenter le résultat à Emmanuel.
+- [x] **Step 2 : Emmanuel** crée la clé d'accès avec l'adresse contact@opencore.fr. La clé est publique par conception (elle figure dans la page). Elle va dans `contact.yml` sous `formulaire.cle_acces`.
+- [x] **Step 3 : tests.**
   - Composant : `<form method="post" action="https://api.web3forms.com/submit">` (ou l'URL du service retenu) ; champs `nom`, `structure`, `commune`, `joignable`, `message` en `required` ; un `<select name="type" required>` avec exactement les 5 options « Association », « Mairie / collectivité », « Tiers-lieu », « Théâtre », « Autre » ; un champ piège `botcheck` masqué ; un champ caché `redirect` = URL absolue de `/merci/`.
   - Site : chaque page fabriquée contient ce formulaire ; `dist/merci/index.html` existe et contient le `titre` de `merci.yml`.
-- [ ] **Step 4 :** FAIL. **Step 5 :** implémenter. **Step 6 :** PASS.
-- [ ] **Step 7 : test réel** depuis le site en aperçu : un envoi arrive dans la boîte contact@opencore.fr (Emmanuel confirme). Envoyer aussi avec le champ piège rempli : rien ne doit arriver.
-- [ ] **Step 8 :** captures, validation. **Step 9 : commit + push** `feat: formulaire de contact`. **Fin de session.**
+- [x] **Step 4 :** FAIL. **Step 5 :** implémenter. **Step 6 :** PASS.
+- [x] **Step 7 (reporté en 6.1, étape 5) : test réel** depuis le site en aperçu : un envoi arrive dans la boîte contact@opencore.fr (Emmanuel confirme). Envoyer aussi avec le champ piège rempli : rien ne doit arriver.
+- [x] **Step 8 :** captures, validation. **Step 9 : commit + push** `feat: formulaire de contact`. **Fin de session.**
 
 ## Fonction 5 — Mentions légales + référencement
 
@@ -184,18 +184,18 @@
 
 **Interfaces :** schéma `mentions {seo, titre, hebergeur {nom, adresse}, texte_donnees}`. L'éditeur (nom, forme, SIREN, adresse, directeur de publication) vient de `coordonnees`, sans duplication.
 
-- [ ] **Step 1 :** vérifier l'adresse légale de GitHub, Inc. sur les conditions d'utilisation de GitHub.
-- [ ] **Step 2 : test** : la page contient « 944 774 470 », « SASU », « Emmanuel Delettrez », « GitHub » ; le pied de page de chaque page a un lien vers `lien('/mentions-legales/')`.
-- [ ] **Step 3 :** FAIL → implémenter → PASS. Le texte des données dit : aucun cookie, aucun suivi, et les messages du formulaire sont envoyés par mail sans être stockés sur le site.
+- [x] **Step 1 :** vérifier l'adresse légale de GitHub, Inc. sur les conditions d'utilisation de GitHub.
+- [x] **Step 2 : test** : la page contient « 944 774 470 », « SASU », « Emmanuel Delettrez », « GitHub » ; le pied de page de chaque page a un lien vers `lien('/mentions-legales/')`.
+- [x] **Step 3 :** FAIL → implémenter → PASS. Le texte des données dit : aucun cookie, aucun suivi, et les messages du formulaire sont envoyés par mail sans être stockés sur le site.
 
 ### Task 5.2 — référencement
 
 **Files :** Modify `src/layouts/Base.astro`, `astro.config.mjs` · Create `public/robots.txt`, `src/components/DonneesStructurees.astro` · Test `tests/site/seo.test.ts`
 
-- [ ] **Step 1 : tests**, pour chaque page : `<title>` = `seo.titre`, `<meta name="description">` = `seo.description`, `<link rel="canonical">` absolu en `https://opencore.fr/…`, `<html lang="fr">`, balises Open Graph (`og:title`, `og:description`, `og:image` absolu). `dist/sitemap-index.xml` existe. `dist/robots.txt` le référence. `dist/index.html` contient un JSON-LD `ProfessionalService` avec `telephone`, `email`, `address`, `areaServed` (`Haute-Vienne`, `Corrèze`, `Creuse`) et `sameAs` LinkedIn.
-- [ ] **Step 2 :** FAIL → ajouter `@astrojs/sitemap`, implémenter → PASS.
-- [ ] **Step 3 :** Lighthouse mobile sur les 4 pages (Chromium préinstallé) → ≥ 95 partout ; corriger sinon.
-- [ ] **Step 4 :** captures, validation. **Step 5 : commit + push** `feat: mentions légales et référencement`. **Fin de session.**
+- [x] **Step 1 : tests**, pour chaque page : `<title>` = `seo.titre`, `<meta name="description">` = `seo.description`, `<link rel="canonical">` absolu en `https://opencore.fr/…`, `<html lang="fr">`, balises Open Graph (`og:title`, `og:description`, `og:image` absolu). `dist/sitemap-index.xml` existe. `dist/robots.txt` le référence. `dist/index.html` contient un JSON-LD `ProfessionalService` avec `telephone`, `email`, `address`, `areaServed` (`Haute-Vienne`, `Corrèze`, `Creuse`) et `sameAs` LinkedIn.
+- [x] **Step 2 :** FAIL → ajouter `@astrojs/sitemap`, implémenter → PASS.
+- [x] **Step 3 :** Lighthouse mobile sur les 4 pages (Chromium préinstallé) → ≥ 95 partout ; corriger sinon.
+- [x] **Step 4 :** captures, validation. **Step 5 : commit + push** `feat: mentions légales et référencement`. **Fin de session.**
 
 ## Fonction 6 — Mise en ligne de test
 

@@ -47,3 +47,15 @@ Note: fonction 5 — page merci à exclure de Google (noindex)
 Task 4.1: clé Web3Forms créée par Emmanuel (compte emmanuel.delettrez@gmail.com, formulaire « Site OPEN CORE », site déclaré opencore.fr) et ajoutée à contact.yml — les messages arrivent sur le compte Gmail (là où contact@opencore.fr arrive déjà)
 Task 4.1: Ruling: étape 7 (envoi réel + champ piège) reportée au test en ligne de la fonction 6 (6.1 étape 5) — api.web3forms.com est bloqué depuis cette session et le site n'est pas encore en ligne ; à vérifier alors : envoi reçu, piège rempli → rien, retour vers /merci/ depuis github.io (site déclaré opencore.fr) — si Web3Forms refuse un autre domaine en gratuit : tester après la bascule (fonction 8)
 Task 4.1: complete (commits 6ed2355..fd53334, tests: npm test →              at least ~348ms faster with isolate: false — reuses workers across files instead of one per file)
+Task 5.1: adresse de GitHub, Inc. vérifiée : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107 (déclaration de confidentialité GitHub, docs.github.com + dépôt github/site-policy)
+Task 5.1: Ruling: champ mentions.libelles ajouté (titres de rubriques : éditeur, SIREN, téléphone, mail, directeur, hébergeur, données, droits) — aucun texte en dur — 8 champs de plus dans l'admin
+Task 5.1: Ruling: texte des données = « aucun cookie, aucun suivi ; messages transmis par mail via Web3Forms, sans être stockés sur ce site » + mail pour exercer ses droits — conforme au ruling 4.1 (pas de promesse « zéro stockage » chez Web3Forms) — aucun
+Task 5.1: Manque (non deviné) : capital social de la SASU et ville du RCS (mentions obligatoires pour une société) ; téléphone de l'hébergeur — à demander à Emmanuel
+Task 5.1: complete (commits 1d4f264..bd1f57e, tests: npm test →              at least ~335ms faster with isolate: false — reuses workers across files instead of one per file)
+Task 5.2: Ruling: robots.txt fabriqué par une route (src/pages/robots.txt.ts) au lieu de public/robots.txt — l'adresse du plan du site suit `site` et `base` (utile en 6.1) — aucun
+Task 5.2: Ruling: page merci en noindex et exclue du plan du site — page sans intérêt pour Google — aucun
+Task 5.2: Ruling: image de partage = emblème OC2 en 600×600 PNG (le SVG n'est pas accepté par les réseaux), partagée par Base et les données structurées (src/lib/image-partage.ts) — un visuel 1200×630 dédié serait plus beau — une image à fournir
+Task 5.2: Ruling: adresse canonique = https://opencore.fr + chemin de la page (base comprise) — en phase de test (6.1) à revoir avec SITE_BASE — aucun
+Task 5.2: Lighthouse mobile (12, Chromium local) : accueil, accompagnement, parcours, mentions → 100/100/100/100 ; poids des pages 25-35 Ko (HTML + CSS + logo + icône)
+Task 5.2: Ruling: scripts/captures.mjs arrête l'aperçu (astro preview stop) — Astro 7 garde l'aperçu en arrière-plan après kill — aucun
+Task 5.2: complete (commits bd1f57e..95503e8, tests: npm test →              at least ~395ms faster with isolate: false — reuses workers across files instead of one per file)
