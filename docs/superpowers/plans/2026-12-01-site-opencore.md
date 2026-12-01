@@ -203,10 +203,10 @@
 
 **Files :** Create `.github/workflows/deployer.yml` · Test `tests/site/base.test.ts`
 
-- [ ] **Step 1 : test** : avec `SITE_BASE=/opencore-site npm run build`, chaque `href`/`src` interne de `dist/**/*.html` (hors `#…`, `tel:`, `mailto:`, `http…`) commence par `/opencore-site/`. Le test lance lui-même ce build dans un dossier de sortie séparé (`--outDir dist-base`).
-- [ ] **Step 2 :** FAIL si un lien n'utilise pas `lien()` → corriger → PASS.
-- [ ] **Step 3 :** workflow sur `push` vers `main` : Node 22, `npm ci`, `npm test`, build avec `SITE_BASE` (variable du dépôt, valeur `/opencore-site` pendant le test), `actions/upload-pages-artifact`, `actions/deploy-pages`. Si les tests échouent, rien n'est publié.
-- [ ] **Step 4 : validations d'Emmanuel**, une par une : (a) passage du dépôt en public ; (b) fusion de la branche de travail sur `main` (pull request) ; (c) activation de Pages (source : GitHub Actions).
+- [x] **Step 1 : test** : avec `SITE_BASE=/opencore-site npm run build`, chaque `href`/`src` interne de `dist/**/*.html` (hors `#…`, `tel:`, `mailto:`, `http…`) commence par `/opencore-site/`. Le test lance lui-même ce build dans un dossier de sortie séparé (`--outDir dist-base`).
+- [x] **Step 2 :** FAIL si un lien n'utilise pas `lien()` → corriger → PASS.
+- [x] **Step 3 :** workflow sur `push` vers `main` : Node 22, `npm ci`, `npm test`, build avec `SITE_BASE` (variable du dépôt, valeur `/opencore-site` pendant le test), `actions/upload-pages-artifact`, `actions/deploy-pages`. Si les tests échouent, rien n'est publié.
+- [x] **Step 4 : validations d'Emmanuel**, une par une : (a) passage du dépôt en public ; (b) fusion de la branche de travail sur `main` (pull request) ; (c) activation de Pages (source : GitHub Actions).
 - [ ] **Step 5 :** ouvrir `https://emmanueldelettrez.github.io/opencore-site/` ; Emmanuel teste sur son téléphone, formulaire compris.
 - [ ] **Step 6 : commit + push** `feat: mise en ligne GitHub Pages`. **Fin de session.**
 

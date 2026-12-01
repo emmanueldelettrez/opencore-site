@@ -69,3 +69,4 @@ Final: minor (deferred): pas de page 404 propre au site — une adresse erronée
 Final: minor (deferred): le mail reçu via Web3Forms n'a pas d'adresse de réponse (pas de champ « email » dédié : « Téléphone ou mail » est un champ libre) — il faut copier le contact à la main
 Final: minor (deferred): champ « Téléphone ou mail » en autocomplete="tel" — le navigateur propose surtout le téléphone
 Task 6.1: Ruling: SITE_URL/SITE_BASE écrits dans le workflow au lieu de variables de dépôt — les réglages du dépôt ne sont pas modifiables depuis cette session ; évite 2 manipulations à Emmanuel — à la bascule (fonction 8), supprimer 2 lignes du workflow
+Task 6.1: Emmanuel a rendu le dépôt public et activé Pages (source GitHub Actions) à la main — les réglages du dépôt ne sont pas modifiables depuis cette session. Pull request emmanueldelettrez/opencore-site#1 fusionnée sur main (31da616) ; workflow « Mettre en ligne » : fabriquer ✓ (tests compris), publier ✓
