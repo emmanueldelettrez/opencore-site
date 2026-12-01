@@ -69,3 +69,11 @@ describe('données structurées', () => {
     expect(d.sameAs).toContain('https://www.linkedin.com/in/emmanueldelettrez/');
   });
 });
+
+describe('Google Search Console', () => {
+  it('le fichier de validation est servi à la racine, au contenu attendu par Google', () => {
+    expect(readFileSync('dist/googlea0a0fc833c8eb3cb.html', 'utf8').trim()).toBe(
+      'google-site-verification: googlea0a0fc833c8eb3cb.html',
+    );
+  });
+});
