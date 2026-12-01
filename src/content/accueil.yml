@@ -4,7 +4,8 @@ seo:
 accroche: L'exigence des grandes scènes, au service de la culture rurale.
 sous_titre: "Associations, mairies, tiers-lieux, petits théâtres : je vous accompagne pour porter vos projets culturels en autonomie."
 note_financement: "L'accompagnement ne doit rien coûter à votre structure : je vous aide à trouver des financements."
-photo: ""
+photo: src/assets/photos/salle-gradins.jpg
+photo_alt: Salle comble pendant un concert, vue des gradins
 constat:
   titre: Le constat
   texte: En milieu rural, l'isolement complique l'accès aux compétences, aux financements et aux partenaires. Je vous accompagne dans vos démarches, chez vous.

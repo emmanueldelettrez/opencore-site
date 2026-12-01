@@ -27,4 +27,12 @@ describe("page d'accueil fabriquée", () => {
     expect(noms).toHaveLength(7);
     for (const nom of noms) expect(doc.text).toContain(nom);
   });
+
+  it('affiche la photo, décrite', () => {
+    const img = doc.querySelector('.hero picture img');
+    expect(img).not.toBeNull();
+    expect(accueil.photo_alt).toBeTruthy();
+    expect(img?.getAttribute('alt')).toBe(accueil.photo_alt);
+    expect(img?.getAttribute('loading')).toBe('eager');
+  });
 });

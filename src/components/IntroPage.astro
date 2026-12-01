@@ -1,17 +1,24 @@
 ---
+import Photo from './Photo.astro';
+
 interface Props {
   titre: string;
   intro: string;
   boutonRdv: string;
+  photo?: string;
+  photoAlt?: string;
 }
 
-const { titre, intro, boutonRdv } = Astro.props;
+const { titre, intro, boutonRdv, photo, photoAlt } = Astro.props;
 ---
 
 <section class="hero">
-  <div class="conteneur">
-    <h1>{titre}</h1>
-    <p class="hero-sous-titre">{intro}</p>
-    <a class="bouton-action" href="#contact">{boutonRdv}</a>
+  <div class:list={['conteneur', { 'hero-grille': photo }]}>
+    <div>
+      <h1>{titre}</h1>
+      <p class="hero-sous-titre">{intro}</p>
+      <a class="bouton-action" href="#contact">{boutonRdv}</a>
+    </div>
+    <Photo chemin={photo} alt={photoAlt ?? ''} prioritaire />
   </div>
 </section>

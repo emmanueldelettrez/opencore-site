@@ -12,7 +12,13 @@ const coordonnees = chargerContenu('coordonnees');
 ---
 
 <Base titre={parcours.seo.titre} description={parcours.seo.description} pageActive="parcours">
-  <IntroPage titre={parcours.titre} intro={parcours.message} boutonRdv={commun.bouton_rdv} />
+  <IntroPage
+    titre={parcours.titre}
+    intro={parcours.message}
+    boutonRdv={commun.bouton_rdv}
+    photo={parcours.photo}
+    photoAlt={parcours.photo_alt}
+  />
   <section class="section section-alt">
     <div class="conteneur etroit">
       <ol class="frise">
