@@ -70,7 +70,8 @@ export const schemas = {
         structure: texte,
         type: texte,
         commune: texte,
-        joignable: texte,
+        mail: texte,
+        telephone: texte,
         message: texte,
       }),
       type_invite: texte,
@@ -81,6 +82,8 @@ export const schemas = {
   }),
 
   merci: z.object({ seo, titre: texte, texte, lien_retour: texte }),
+
+  introuvable: z.object({ seo, titre: texte, texte, lien_retour: texte }),
 
   mentions: z.object({
     seo,
@@ -169,4 +172,5 @@ export type Accueil = z.infer<typeof schemas.accueil>;
 export type Accompagnement = z.infer<typeof schemas.accompagnement>;
 export type Parcours = z.infer<typeof schemas.parcours>;
 export type Merci = z.infer<typeof schemas.merci>;
+export type Introuvable = z.infer<typeof schemas.introuvable>;
 export type Mentions = z.infer<typeof schemas.mentions>;
