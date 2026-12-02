@@ -30,8 +30,19 @@ describe('formulaire de contact', () => {
     expect(form.getAttribute('action')).toBe('https://api.web3forms.com/submit');
   });
 
-  it.each(['nom', 'structure', 'commune', 'joignable', 'message'])('le champ %s est obligatoire', (nom) => {
+  it.each(['nom', 'structure', 'commune', 'email', 'message'])('le champ %s est obligatoire', (nom) => {
     expect(champ(nom)?.hasAttribute('required')).toBe(true);
+  });
+
+  it('le mail du visiteur sert d’adresse de réponse (champ « email » de Web3Forms)', () => {
+    expect(champ('email')?.getAttribute('type')).toBe('email');
+    expect(champ('email')?.getAttribute('autocomplete')).toBe('email');
+  });
+
+  it('le téléphone est facultatif', () => {
+    expect(champ('telephone')?.getAttribute('type')).toBe('tel');
+    expect(champ('telephone')?.hasAttribute('required')).toBe(false);
+    expect(champ('joignable')).toBeNull();
   });
 
   it('propose exactement les 5 types de structure, choix obligatoire', () => {
@@ -47,7 +58,7 @@ describe('formulaire de contact', () => {
   });
 
   it('chaque champ visible a son libellé', () => {
-    for (const nom of ['nom', 'structure', 'type', 'commune', 'joignable', 'message']) {
+    for (const nom of ['nom', 'structure', 'type', 'commune', 'email', 'telephone', 'message']) {
       const id = champ(nom)?.getAttribute('id');
       expect(id).toBeTruthy();
       expect(form.querySelector(`label[for="${id}"]`)?.text.trim()).toBeTruthy();

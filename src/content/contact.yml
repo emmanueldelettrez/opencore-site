@@ -11,7 +11,8 @@ formulaire:
     structure: Votre structure
     type: Type de structure
     commune: Commune
-    joignable: Téléphone ou mail
+    mail: Votre mail
+    telephone: Votre téléphone (facultatif)
     message: Votre projet en quelques mots
   type_invite: Choisir…
   types:

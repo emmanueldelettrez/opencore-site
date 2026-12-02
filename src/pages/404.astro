@@ -1,0 +1,11 @@
+---
+import MessageSimple from '../components/MessageSimple.astro';
+import Base from '../layouts/Base.astro';
+import { chargerContenu } from '../lib/contenu';
+
+const c = chargerContenu('introuvable');
+---
+
+<Base titre={c.seo.titre} description={c.seo.description} pageActive={null} indexer={false}>
+  <MessageSimple titre={c.titre} texte={c.texte} lienRetour={c.lien_retour} />
+</Base>

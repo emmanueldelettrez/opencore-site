@@ -1,0 +1,19 @@
+---
+import { lien } from '../lib/lien';
+
+interface Props {
+  titre: string;
+  texte: string;
+  lienRetour: string;
+}
+
+const { titre, texte, lienRetour } = Astro.props;
+---
+
+<section class="hero">
+  <div class="conteneur">
+    <h1>{titre}</h1>
+    <p class="hero-sous-titre">{texte}</p>
+    <a class="lien-fleche" href={lien('/')}>{lienRetour}</a>
+  </div>
+</section>

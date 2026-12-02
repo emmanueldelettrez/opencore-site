@@ -58,8 +58,11 @@ const f = contact.formulaire;
       <label for="f-commune">{f.libelles.commune}</label>
       <input id="f-commune" name="commune" type="text" autocomplete="address-level2" required />
 
-      <label for="f-joignable">{f.libelles.joignable}</label>
-      <input id="f-joignable" name="joignable" type="text" autocomplete="tel" required />
+      <label for="f-email">{f.libelles.mail}</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required />
+
+      <label for="f-telephone">{f.libelles.telephone}</label>
+      <input id="f-telephone" name="telephone" type="tel" autocomplete="tel" />
 
       <label for="f-message">{f.libelles.message}</label>
       <textarea id="f-message" name="message" rows="5" required></textarea>
